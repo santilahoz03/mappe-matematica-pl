@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Plan Powtórek 30 Dni — 130 Map do Matematyki</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@700;800&family=Nunito+Sans:wght@400;600;700&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Nunito Sans',sans-serif;background:#fffdf8;color:#1a2747}
+@page{size:210mm 297mm;margin:0}
+.page{width:210mm;min-height:297mm;page-break-after:always;padding:12mm 14mm;display:flex;flex-direction:column}
+.page-cover{background:#1a2747;justify-content:center;align-items:center;text-align:center;gap:14px}
+.cover-title{font-family:'Lexend',sans-serif;font-size:28pt;font-weight:800;color:#fde68a;line-height:1.1}
+.cover-sub{font-size:12pt;color:rgba(255,255,255,.75)}
+.cover-badge{background:#fde68a;color:#1a2747;font-weight:800;font-size:10pt;padding:7px 22px;border-radius:50px;margin-top:14px}
+h1{font-family:'Lexend',sans-serif;font-size:16pt;font-weight:800;color:#1a2747;border-bottom:3px solid #fde68a;padding-bottom:7px;margin-bottom:12px}
+h2{font-family:'Lexend',sans-serif;font-size:12pt;font-weight:800;color:#1a2747;margin-bottom:8px;margin-top:14px}
+p{font-size:10pt;line-height:1.65;color:#374151;margin-bottom:7px}
+.cal-header{display:grid;grid-template-columns:repeat(7,1fr);background:#1a2747;border-radius:6px 6px 0 0;overflow:hidden}
+.cal-header div{color:#fde68a;font-weight:800;font-size:8.5pt;text-align:center;padding:5px 0}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);border:2px solid #1a2747;border-top:none;border-radius:0 0 6px 6px;overflow:hidden}
+.cal-cell{border-right:1px solid #e2e8f0;border-bottom:1px solid #e2e8f0;padding:4px 5px;min-height:50px;font-size:7.5pt}
+.cal-cell:nth-child(7n){border-right:none}
+.cal-cell:nth-last-child(-n+7){border-bottom:none}
+.day-num{font-family:'Lexend',sans-serif;font-weight:800;font-size:10pt;color:#1a2747}
+.day-mod{font-size:7pt;color:#ca8a04;font-weight:700;margin-top:1px}
+.day-task{font-size:6.5pt;color:#64748b;margin-top:1px}
+.cal-cell.review{background:#fef3c7}
+.cal-cell.test{background:#ecfdf5}
+.cal-cell.rest{background:#f8fafc}
+.legend{display:flex;gap:10px;margin-top:6px;flex-wrap:wrap}
+.legend-item{display:flex;align-items:center;gap:5px;font-size:8pt;color:#374151}
+.legend-dot{width:12px;height:12px;border-radius:3px}
+.tip{background:#fef3c7;border:1px solid #fde68a;border-radius:8px;padding:10px 12px;font-size:9pt;color:#78350f;margin:10px 0}
+.checklist-day{list-style:none;margin:0 0 10px}
+.checklist-day li{padding:4px 0 4px 24px;position:relative;font-size:9.5pt;border-bottom:1px solid #f1f5f9}
+.checklist-day li::before{content:'□';position:absolute;left:0;font-size:12pt;color:#1a2747;top:2px}
+.mini-test{background:#ecfdf5;border:1px solid #86efac;border-radius:8px;padding:10px 12px;margin:8px 0}
+.mini-test h3{font-family:'Lexend',sans-serif;font-size:11pt;font-weight:800;color:#166534;margin-bottom:6px}
+.mini-test .q{font-size:9.5pt;color:#374151;padding:4px 0;border-bottom:1px solid #d1fae5}
+.answer-line{border-bottom:1px solid #cbd5e1;min-height:16px;margin:4px 0 8px}
+.recovery{background:#fef2f2;border:1px solid #fca5a5;border-radius:8px;padding:10px 12px;margin:8px 0}
+.recovery h3{font-family:'Lexend',sans-serif;font-size:11pt;font-weight:800;color:#991b1b;margin-bottom:6px}
+</style>
+</head>
+<body>
+
+<!-- Okładka -->
+<div class="page page-cover">
+  <div style="font-size:40pt">📅</div>
+  <div class="cover-title">Plan Powtórek<br>30 Dni</div>
+  <div class="cover-sub">Codzienny kalendarz do matury<br>z listami kontrolnymi, mini-testami i schematem nadrabiania</div>
+  <div class="cover-badge">130 Map do Matematyki</div>
+</div>
+
+<!-- Jak to działa -->
+<div class="page">
+  <h1>Jak działa ten plan</h1>
+  <p>Ten plan rozkłada twoje <strong>11 modułów</strong> na <strong>30 dni</strong> nauki. Każdy dzień ma główny moduł, listę kontrolną aktywności i mini-test. Dni powtórek pozwalają utrwalić materiał przed przejściem dalej.</p>
+
+  <h2>Struktura tygodniowa</h2>
+  <div class="tip">
+    <strong>Poniedziałek–Piątek:</strong> Nauka 1 modułu dziennie (40–60 min)<br>
+    <strong>Sobota:</strong> Powtórka tygodnia (30 min)<br>
+    <strong>Niedziela:</strong> Mini-test + planowanie następnego tygodnia
+  </div>
+
+  <h2>Twoje 11 modułów w 30 dniach</h2>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px">
+    <div style="background:#f8fafc;border:1.5px solid #1a2747;border-radius:6px;padding:8px 10px"><div style="font-weight:800;font-size:9pt;color:#ca8a04;margin-bottom:3px">Tydzień 1 (Dni 1–7)</div><div style="font-size:9pt">Moduły 1–3<br>Podstawy algebry</div></div>
+    <div style="background:#f8fafc;border:1.5px solid #1a2747;border-radius:6px;padding:8px 10px"><div style="font-weight:800;font-size:9pt;color:#ca8a04;margin-bottom:3px">Tydzień 2 (Dni 8–14)</div><div style="font-size:9pt">Moduły 4–6<br>Geometria i funkcje</div></div>
+    <div style="background:#f8fafc;border:1.5px solid #1a2747;border-radius:6px;padding:8px 10px"><div style="font-weight:800;font-size:9pt;color:#ca8a04;margin-bottom:3px">Tydzień 3 (Dni 15–21)</div><div style="font-size:9pt">Moduły 7–9<br>Trygonometria i analiza</div></div>
+    <div style="background:#f8fafc;border:1.5px solid #1a2747;border-radius:6px;padding:8px 10px"><div style="font-weight:800;font-size:9pt;color:#ca8a04;margin-bottom:3px">Tydzień 4 (Dni 22–30)</div><div style="font-size:9pt">Moduły 10–11<br>Prawdop./stat. + finalna powtórka</div></div>
+  </div>
+
+  <div class="legend">
+    <div class="legend-item"><div class="legend-dot" style="background:#fffdf8;border:1.5px solid #1a2747"></div>Nauka modułu</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#fef3c7;border:1.5px solid #fde68a"></div>Powtórka tygodniowa</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#ecfdf5;border:1.5px solid #86efac"></div>Mini-test</div>
+    <div class="legend-item"><div class="legend-dot" style="background:#f8fafc;border:1.5px solid #e2e8f0"></div>Zaplanowany odpoczynek</div>
+  </div>
+</div>
+
+<!-- Kalendarz Tydzień 1 -->
+<div class="page">
+  <h1>Tydzień 1 — Dni 1–7</h1>
+  <div class="cal-header"><div>PON</div><div>WT</div><div>ŚR</div><div>CZW</div><div>PT</div><div>SOB</div><div>NDZ</div></div>
+  <div class="cal-grid">
+    <div class="cal-cell"><div class="day-num">1</div><div class="day-mod">Moduł 1</div><div class="day-task">Przeczytaj mapę + wzór</div></div>
+    <div class="cal-cell"><div class="day-num">2</div><div class="day-mod">Moduł 1</div><div class="day-task">Ćwiczenia podstawowe × 3</div></div>
+    <div class="cal-cell"><div class="day-num">3</div><div class="day-mod">Moduł 2</div><div class="day-task">Przeczytaj mapę + wzór</div></div>
+    <div class="cal-cell"><div class="day-num">4</div><div class="day-mod">Moduł 2</div><div class="day-task">Ćwiczenia podstawowe × 3</div></div>
+    <div class="cal-cell"><div class="day-num">5</div><div class="day-mod">Moduł 3</div><div class="day-task">Przeczytaj mapę + ćwiczenia</div></div>
+    <div class="cal-cell review"><div class="day-num">6</div><div class="day-mod">Powtórka</div><div class="day-task">Przejrzyj moduły 1–3</div></div>
+    <div class="cal-cell test"><div class="day-num">7</div><div class="day-mod">Mini-test 1</div><div class="day-task">Nast. strona + plan tydz. 2</div></div>
+  </div>
+
+  <h2 style="margin-top:14px">Codzienna Lista Kontrolna</h2>
+  <ul class="checklist-day">
+    <li>Przeczytałem/am mapę dzisiejszego modułu w 130 Mapach do Matematyki</li>
+    <li>Zapisałem/am główny wzór w zeszycie (z pamięci)</li>
+    <li>Zrobiłem/am co najmniej 2 ćwiczenia z danego typu zadania</li>
+    <li>Poprawiłem/am błędy i zrozumiałem/am dlaczego je popełniłem/am</li>
+    <li>Zaktualizowałem/am Wydrukowany Tygodniowy Planner</li>
+  </ul>
+
+  <div class="mini-test">
+    <h3>Mini-test 1 (dzień 7) — Moduły 1–3</h3>
+    <div class="q">1. Zapisz wzór na wyróżnik i wyjaśnij do czego służy.</div>
+    <div class="answer-line"></div>
+    <div class="q">2. Rozwiąż: 2x² − 5x + 3 = 0</div>
+    <div class="answer-line"></div>
+    <div class="q">3. Jaka jest odległość między punktami A(1, 2) i B(4, 6)?</div>
+    <div class="answer-line"></div>
+    <div class="q">4. Zapisz równanie prostej przechodzącej przez (0, 3) ze współczynnikiem kierunkowym m = 2.</div>
+    <div class="answer-line"></div>
+    <p style="font-size:8.5pt;color:#166534;margin-top:4px">Popraw z 130 Mapami. Jeśli pomylisz się więcej niż 1 raz: poświęć 15 minut extra na moduł, w którym się pomyliłeś/aś, przed tygodniem 2.</p>
+  </div>
+</div>
+
+<!-- Kalendarz Tydzień 2 -->
+<div class="page">
+  <h1>Tydzień 2 — Dni 8–14</h1>
+  <div class="cal-header"><div>PON</div><div>WT</div><div>ŚR</div><div>CZW</div><div>PT</div><div>SOB</div><div>NDZ</div></div>
+  <div class="cal-grid">
+    <div class="cal-cell"><div class="day-num">8</div><div class="day-mod">Moduł 4</div><div class="day-task">Przeczytaj mapę + wzór</div></div>
+    <div class="cal-cell"><div class="day-num">9</div><div class="day-mod">Moduł 4</div><div class="day-task">Ćwiczenia podstawowe × 3</div></div>
+    <div class="cal-cell"><div class="day-num">10</div><div class="day-mod">Moduł 5</div><div class="day-task">Przeczytaj mapę + wzór</div></div>
+    <div class="cal-cell"><div class="day-num">11</div><div class="day-mod">Moduł 5</div><div class="day-task">Ćwiczenia podstawowe × 3</div></div>
+    <div class="cal-cell"><div class="day-num">12</div><div class="day-mod">Moduł 6</div><div class="day-task">Przeczytaj mapę + ćwiczenia</div></div>
+    <div class="cal-cell review"><div class="day-num">13</div><div class="day-mod">Powtórka</div><div class="day-task">Przejrzyj moduły 4–6</div></div>
+    <div class="cal-cell test"><div class="day-num">14</div><div class="day-mod">Mini-test 2</div><div class="day-task">Nast. strona + plan tydz. 3</div></div>
+  </div>
+
+  <div class="mini-test" style="margin-top:14px">
+    <h3>Mini-test 2 (dzień 14) — Moduły 4–6</h3>
+    <div class="q">1. Oblicz pole trójkąta o podstawie = 8 cm i wysokości = 5 cm.</div>
+    <div class="answer-line"></div>
+    <div class="q">2. Jaki jest wierzchołek paraboli y = x² − 4x + 3?</div>
+    <div class="answer-line"></div>
+    <div class="q">3. Dwie proste mają współczynniki kierunkowe m₁ = 2 i m₂. Są prostopadłe. Ile wynosi m₂?</div>
+    <div class="answer-line"></div>
+    <div class="q">4. Zapisz podstawowe własności logarytmów (co najmniej 2).</div>
+    <div class="answer-line"></div>
+  </div>
+
+  <h2>Tygodniowa Lista Kontrolna (robić każdą sobotę)</h2>
+  <ul class="checklist-day">
+    <li>Ukończyłem/am wszystkie 5 dni nauki w tym tygodniu?</li>
+    <li>Zapisałem/am w zeszycie wzory przestudiowanych modułów?</li>
+    <li>Rozwiązałem/am niedzielny mini-test bez zaglądania do notatek?</li>
+    <li>Zidentyfikowałem/am najsłabszy moduł do wzmocnienia w następnym tygodniu?</li>
+  </ul>
+</div>
+
+<!-- Kalendarze Tydzień 3–4 -->
+<div class="page">
+  <h1>Tydzień 3 — Dni 15–21</h1>
+  <div class="cal-header"><div>PON</div><div>WT</div><div>ŚR</div><div>CZW</div><div>PT</div><div>SOB</div><div>NDZ</div></div>
+  <div class="cal-grid">
+    <div class="cal-cell"><div class="day-num">15</div><div class="day-mod">Moduł 7</div><div class="day-task">Trygonometria podstawowa</div></div>
+    <div class="cal-cell"><div class="day-num">16</div><div class="day-mod">Moduł 7</div><div class="day-task">Tożsamości + ćwiczenia</div></div>
+    <div class="cal-cell"><div class="day-num">17</div><div class="day-mod">Moduł 8</div><div class="day-task">Przeczytaj mapę + wzór</div></div>
+    <div class="cal-cell"><div class="day-num">18</div><div class="day-mod">Moduł 8</div><div class="day-task">Ćwiczenia podstawowe × 3</div></div>
+    <div class="cal-cell"><div class="day-num">19</div><div class="day-mod">Moduł 9</div><div class="day-task">Przeczytaj mapę + ćwiczenia</div></div>
+    <div class="cal-cell review"><div class="day-num">20</div><div class="day-mod">Powtórka</div><div class="day-task">Przejrzyj moduły 7–9</div></div>
+    <div class="cal-cell test"><div class="day-num">21</div><div class="day-mod">Mini-test 3</div><div class="day-task">Nast. strona + plan tydz. 4</div></div>
+  </div>
+
+  <div class="mini-test" style="margin-top:14px">
+    <h3>Mini-test 3 (dzień 21) — Moduły 7–9</h3>
+    <div class="q">1. Ile wynosi sin(30°), cos(60°) i tan(45°)?</div>
+    <div class="answer-line"></div>
+    <div class="q">2. Jaka jest pochodna f(x) = 3x² − 2x + 5?</div>
+    <div class="answer-line"></div>
+    <div class="q">3. Oblicz całkę ∫(2x + 1)dx.</div>
+    <div class="answer-line"></div>
+    <div class="q">4. Zastosuj twierdzenie sinusów: a = 5, A = 30°, B = 90°. Znajdź b.</div>
+    <div class="answer-line"></div>
+  </div>
+
+  <h1 style="margin-top:16px">Tydzień 4 — Dni 22–30</h1>
+  <div class="cal-header"><div>PON</div><div>WT</div><div>ŚR</div><div>CZW</div><div>PT</div><div>SOB</div><div>NDZ</div></div>
+  <div class="cal-grid">
+    <div class="cal-cell"><div class="day-num">22</div><div class="day-mod">Moduł 10</div><div class="day-task">Prawdopodob. podstawowe</div></div>
+    <div class="cal-cell"><div class="day-num">23</div><div class="day-mod">Moduł 10</div><div class="day-task">Statystyka + ćwiczenia</div></div>
+    <div class="cal-cell"><div class="day-num">24</div><div class="day-mod">Moduł 11</div><div class="day-task">Przeczytaj mapę + wzór</div></div>
+    <div class="cal-cell"><div class="day-num">25</div><div class="day-mod">Powtórka 1–5</div><div class="day-task">Przejrzyj kluczowe wzory</div></div>
+    <div class="cal-cell review"><div class="day-num">26</div><div class="day-mod">Powtórka 6–11</div><div class="day-task">Przejrzyj kluczowe wzory</div></div>
+    <div class="cal-cell test"><div class="day-num">27</div><div class="day-mod">Symulacja</div><div class="day-task">Mieszane ćwicz. ze wszystkich modułów</div></div>
+    <div class="cal-cell rest"><div class="day-num">28</div><div class="day-mod">Odpoczynek</div><div class="day-task">Bez nauki — regeneracja</div></div>
+    <div class="cal-cell review"><div class="day-num">29</div><div class="day-mod">Finalna powtórka</div><div class="day-task">Tylko trudne wzory</div></div>
+    <div class="cal-cell test"><div class="day-num">30</div><div class="day-mod">Gotowy/a!</div><div class="day-task">Jesteś przygotowany/a 🎯</div></div>
+  </div>
+</div>
+
+<!-- Schemat nadrabiania -->
+<div class="page">
+  <h1>Schemat Nadrabiania</h1>
+  <p>Jeśli masz opóźnienie w planie lub opuściłeś/aś kilka dni, użyj tego schematu żeby wrócić na właściwy tor bez utraty efektywności.</p>
+
+  <div class="recovery">
+    <h3>Opóźnienie 1–2 dni</h3>
+    <p><strong>Co zrobić:</strong> Nie nadrabiaj opuszczonych dni. Kontynuuj od miejsca, w którym jesteś i dodaj 15 minut extra do kolejnych 2 dni nauki. Sobotnie dni powtórek możesz skrócić do 20 minut jeśli potrzebujesz.</p>
+  </div>
+
+  <div class="recovery">
+    <h3>Opóźnienie 3–5 dni (1 niekompletny tydzień)</h3>
+    <p><strong>Co zrobić:</strong> Zidentyfikuj najważniejszy moduł z tygodnia który opuściłeś/aś (zazwyczaj ten który czujesz jako najsłabszy). Poświęć mu 2 dni zamiast jednego w następnym tygodniu. Pomiń dzień odpoczynku jeśli jesteś w tygodniu 4.</p>
+  </div>
+
+  <div class="recovery">
+    <h3>Opóźnienie powyżej 1 tygodnia</h3>
+    <p><strong>Co zrobić:</strong> Nie próbuj nadrobić wszystkiego. Wybierz 6 modułów najbardziej prawdopodobnych na twoim egzaminie i skoncentruj ostatnie 2 tygodnie na nich. Jakość ponad ilość. Jeden dobrze zrozumiany moduł jest wart więcej niż pięć przejrzanych pobieżnie.</p>
+  </div>
+
+  <h2>6 modułów o wysokim priorytecie na maturze</h2>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:12px">
+    <div style="background:#fef3c7;border-left:4px solid #ca8a04;padding:7px 10px;border-radius:0 6px 6px 0"><strong>Równania 2. stopnia</strong><br><span style="font-size:9pt">Wysoka częstotliwość na maturze</span></div>
+    <div style="background:#fef3c7;border-left:4px solid #ca8a04;padding:7px 10px;border-radius:0 6px 6px 0"><strong>Geometria analityczna</strong><br><span style="font-size:9pt">Proste, parabole, odległości</span></div>
+    <div style="background:#fef3c7;border-left:4px solid #ca8a04;padding:7px 10px;border-radius:0 6px 6px 0"><strong>Funkcje</strong><br><span style="font-size:9pt">Dziedzina, wykres, przekształcenia</span></div>
+    <div style="background:#fef3c7;border-left:4px solid #ca8a04;padding:7px 10px;border-radius:0 6px 6px 0"><strong>Logarytmy i wykładniki</strong><br><span style="font-size:9pt">Własności i rozwiązywanie równań</span></div>
+    <div style="background:#fef3c7;border-left:4px solid #ca8a04;padding:7px 10px;border-radius:0 6px 6px 0"><strong>Trygonometria</strong><br><span style="font-size:9pt">sin, cos, tan + twierdzenia</span></div>
+    <div style="background:#fef3c7;border-left:4px solid #ca8a04;padding:7px 10px;border-radius:0 6px 6px 0"><strong>Prawdopodobieństwo i statystyka</strong><br><span style="font-size:9pt">Często obecne na egzaminie</span></div>
+  </div>
+
+  <div class="tip" style="margin-top:8px"><strong>Następny krok:</strong> wróć do 130 Map do Matematyki i zacznij Dzień 1 planu. Powodzenia w nauce!</div>
+</div>
+
+</body>
+</html>

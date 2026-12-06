@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Słownik Symboli Matematycznych</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@700;800&family=Nunito+Sans:wght@400;600;700&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Nunito Sans',sans-serif;background:#fffdf8;color:#1a2747}
+@page{size:210mm 297mm;margin:0}
+.page{width:210mm;min-height:297mm;page-break-after:always;padding:10mm 12mm;display:flex;flex-direction:column}
+.page-cover{background:#1a2747;justify-content:center;align-items:center;text-align:center;gap:14px}
+.cover-title{font-family:'Lexend',sans-serif;font-size:24pt;font-weight:800;color:#fde68a;line-height:1.1}
+.cover-sub{font-size:11pt;color:rgba(255,255,255,.75)}
+.cover-badge{background:#fde68a;color:#1a2747;font-weight:800;font-size:10pt;padding:7px 22px;border-radius:50px;margin-top:14px}
+h1{font-family:'Lexend',sans-serif;font-size:12pt;font-weight:800;color:#1a2747;border-bottom:3px solid #fde68a;padding-bottom:4px;margin-bottom:8px}
+.section-label{font-family:'Lexend',sans-serif;font-size:9.5pt;font-weight:800;color:#ca8a04;margin-bottom:4px;margin-top:10px;text-transform:uppercase;letter-spacing:.5px}
+table{width:100%;border-collapse:collapse;font-size:8.5pt;margin-bottom:6px}
+thead th{background:#1a2747;color:#fde68a;padding:4px 6px;text-align:left;font-weight:800;font-size:8pt}
+tbody tr:nth-child(even){background:#f8fafc}
+tbody td{padding:3.5px 6px;border-bottom:1px solid #e2e8f0;vertical-align:top;line-height:1.45}
+tbody td:first-child{font-family:'Courier New',monospace;font-weight:700;font-size:10pt;color:#1a2747;text-align:center;min-width:28px}
+tbody td:nth-child(2){font-weight:700;color:#374151}
+tbody td:nth-child(3){color:#374151}
+tbody td:nth-child(4){color:#ca8a04;font-family:'Courier New',monospace;font-size:8pt}
+.tip{background:#fef3c7;border:1px solid #fde68a;border-radius:6px;padding:6px 10px;font-size:8.5pt;color:#78350f;margin-top:8px}
+</style>
+</head>
+<body>
+
+<!-- Okładka -->
+<div class="page page-cover">
+  <div style="font-size:40pt">∑</div>
+  <div class="cover-title">Słownik Symboli<br>Matematycznych</div>
+  <div class="cover-sub">60 niezbędnych symboli ze znaczeniem i przykładem użycia</div>
+  <div class="cover-badge">130 Map do Matematyki</div>
+</div>
+
+<!-- Część 1 -->
+<div class="page">
+  <h1>Symbole matematyczne — Część 1</h1>
+
+  <div class="section-label">Logika i teoria zbiorów</div>
+  <table>
+    <thead><tr><th>Sym.</th><th>Nazwa</th><th>Znaczenie</th><th>Przykład</th></tr></thead>
+    <tbody>
+      <tr><td>∧</td><td>Koniunkcja</td><td>«i» logiczne</td><td>A∧B: A i B</td></tr>
+      <tr><td>∨</td><td>Dysjunkcja</td><td>«lub» logiczne</td><td>A∨B: A lub B</td></tr>
+      <tr><td>¬</td><td>Negacja</td><td>«nieprawda że»</td><td>¬A: nieprawda A</td></tr>
+      <tr><td>⇒</td><td>Implikacja</td><td>«jeśli…to»</td><td>A⇒B</td></tr>
+      <tr><td>⇔</td><td>Równoważność</td><td>«wtedy i tylko wtedy»</td><td>A⇔B</td></tr>
+      <tr><td>∈</td><td>Należy do</td><td>element należy do zbioru</td><td>3∈ℕ</td></tr>
+      <tr><td>∉</td><td>Nie należy do</td><td>element nie należy do zbioru</td><td>−1∉ℕ</td></tr>
+      <tr><td>⊂</td><td>Podzbiór właściwy</td><td>zawarty ściśle w</td><td>ℕ⊂ℤ</td></tr>
+      <tr><td>⊆</td><td>Podzbiór</td><td>zawarty w lub równy</td><td>A⊆A</td></tr>
+      <tr><td>∪</td><td>Suma zbiorów</td><td>elementy A lub B lub obu</td><td>A∪B</td></tr>
+      <tr><td>∩</td><td>Iloczyn zbiorów</td><td>elementy wspólne A i B</td><td>A∩B</td></tr>
+      <tr><td>∅</td><td>Zbiór pusty</td><td>zbiór bez elementów</td><td>A∩B=∅</td></tr>
+      <tr><td>∀</td><td>Kwantyfikator ogólny</td><td>«dla każdego»</td><td>∀x∈ℝ</td></tr>
+      <tr><td>∃</td><td>Kwantyfikator szczegółowy</td><td>«istnieje»</td><td>∃x: x²=4</td></tr>
+    </tbody>
+  </table>
+
+  <div class="section-label">Liczby</div>
+  <table>
+    <thead><tr><th>Sym.</th><th>Nazwa</th><th>Znaczenie</th><th>Przykład</th></tr></thead>
+    <tbody>
+      <tr><td>ℕ</td><td>Naturalne</td><td>liczby naturalne (0,1,2,3...)</td><td>5∈ℕ</td></tr>
+      <tr><td>ℤ</td><td>Całkowite</td><td>liczby całkowite (...−2,−1,0,1,2...)</td><td>−3∈ℤ</td></tr>
+      <tr><td>ℚ</td><td>Wymierne</td><td>ułamki p/q (q≠0)</td><td>1/2∈ℚ</td></tr>
+      <tr><td>ℝ</td><td>Rzeczywiste</td><td>wszystkie liczby na osi</td><td>π∈ℝ</td></tr>
+      <tr><td>ℂ</td><td>Zespolone</td><td>liczby postaci a+bi</td><td>2+3i∈ℂ</td></tr>
+      <tr><td>i</td><td>Jednostka urojona</td><td>i²=−1</td><td>i=√(−1)</td></tr>
+      <tr><td>π</td><td>Pi</td><td>stosunek obwodu do średnicy</td><td>π≈3,14159</td></tr>
+      <tr><td>e</td><td>Liczba Eulera</td><td>podstawa logarytmu naturalnego</td><td>e≈2,71828</td></tr>
+    </tbody>
+  </table>
+
+  <div class="section-label">Działania i relacje</div>
+  <table>
+    <thead><tr><th>Sym.</th><th>Nazwa</th><th>Znaczenie</th><th>Przykład</th></tr></thead>
+    <tbody>
+      <tr><td>|x|</td><td>Wartość bezwzględna</td><td>odległość od zera</td><td>|−3|=3</td></tr>
+      <tr><td>n!</td><td>Silnia</td><td>n·(n−1)·...·2·1</td><td>4!=24</td></tr>
+      <tr><td>∑</td><td>Suma</td><td>suma serii wyrazów</td><td>∑ᵢxᵢ</td></tr>
+      <tr><td>∏</td><td>Iloczyn</td><td>iloczyn serii wyrazów</td><td>∏ᵢxᵢ</td></tr>
+      <tr><td>≈</td><td>Przybliżone</td><td>w przybliżeniu równe</td><td>π≈3,14</td></tr>
+      <tr><td>≠</td><td>Różne od</td><td>nie jest równe</td><td>2≠3</td></tr>
+      <tr><td>≤</td><td>Mniejsze lub równe</td><td>mniejsze lub równe</td><td>x≤5</td></tr>
+      <tr><td>≥</td><td>Większe lub równe</td><td>większe lub równe</td><td>x≥0</td></tr>
+      <tr><td>∝</td><td>Proporcjonalne</td><td>proporcjonalne do</td><td>y∝x</td></tr>
+      <tr><td>⌊x⌋</td><td>Podłoga</td><td>największa liczba całkowita ≤x</td><td>⌊3,7⌋=3</td></tr>
+      <tr><td>⌈x⌉</td><td>Sufit</td><td>najmniejsza liczba całkowita ≥x</td><td>⌈3,2⌉=4</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- Część 2 -->
+<div class="page">
+  <h1>Symbole matematyczne — Część 2</h1>
+
+  <div class="section-label">Geometria i trygonometria</div>
+  <table>
+    <thead><tr><th>Sym.</th><th>Nazwa</th><th>Znaczenie</th><th>Przykład</th></tr></thead>
+    <tbody>
+      <tr><td>°</td><td>Stopień</td><td>jednostka kąta</td><td>90°</td></tr>
+      <tr><td>rad</td><td>Radian</td><td>jednostka kąta (SI)</td><td>π/2 rad</td></tr>
+      <tr><td>⊥</td><td>Prostopadłe</td><td>dwie proste prostopadłe</td><td>AB⊥CD</td></tr>
+      <tr><td>∥</td><td>Równoległe</td><td>dwie proste równoległe</td><td>AB∥CD</td></tr>
+      <tr><td>△</td><td>Trójkąt</td><td>figura trójkątna</td><td>△ABC</td></tr>
+      <tr><td>∠</td><td>Kąt</td><td>kąt</td><td>∠ABC=45°</td></tr>
+      <tr><td>sin</td><td>Sinus</td><td>stosunek przeciwległej do przeciwprostokątnej</td><td>sin30°=1/2</td></tr>
+      <tr><td>cos</td><td>Cosinus</td><td>stosunek przyległej do przeciwprostokątnej</td><td>cos60°=1/2</td></tr>
+      <tr><td>tan</td><td>Tangens</td><td>stosunek sinusa do cosinusa</td><td>tan45°=1</td></tr>
+      <tr><td>arcsin</td><td>Arcussinus</td><td>funkcja odwrotna do sinusa</td><td>arcsin(1/2)=30°</td></tr>
+      <tr><td>arccos</td><td>Arcuscosinus</td><td>funkcja odwrotna do cosinusa</td><td>arccos(0)=90°</td></tr>
+    </tbody>
+  </table>
+
+  <div class="section-label">Analiza matematyczna</div>
+  <table>
+    <thead><tr><th>Sym.</th><th>Nazwa</th><th>Znaczenie</th><th>Przykład</th></tr></thead>
+    <tbody>
+      <tr><td>lim</td><td>Granica</td><td>wartość do której dąży funkcja</td><td>lim(x→0) sinx/x=1</td></tr>
+      <tr><td>→</td><td>Dąży do</td><td>zmienna zmierza do wartości</td><td>x→+∞</td></tr>
+      <tr><td>∞</td><td>Nieskończoność</td><td>liczba większa od każdej stałej</td><td>lim=+∞</td></tr>
+      <tr><td>f'(x)</td><td>Pochodna</td><td>pochodna f względem x</td><td>(x²)'=2x</td></tr>
+      <tr><td>df/dx</td><td>Różniczka</td><td>notacja różniczkowa pochodnej</td><td>d(x²)/dx=2x</td></tr>
+      <tr><td>f''(x)</td><td>Pochodna druga</td><td>pochodna pochodnej</td><td>(x³)''=6x</td></tr>
+      <tr><td>∫f dx</td><td>Całka nieoznaczona</td><td>rodzina pierwotnnych f</td><td>∫2x dx=x²+C</td></tr>
+      <tr><td>∫ₐᵇf dx</td><td>Całka oznaczona</td><td>pole pod wykresem od a do b</td><td>∫₀¹x dx=1/2</td></tr>
+      <tr><td>Δ</td><td>Wyróżnik</td><td>b²−4ac równania kwadratowego</td><td>Δ&gt;0 → 2 pierw.</td></tr>
+      <tr><td>e</td><td>Eksponens</td><td>liczba Eulera (podstawa ln)</td><td>eˣ'=eˣ</td></tr>
+      <tr><td>ln</td><td>Logarytm naturalny</td><td>logarytm o podstawie e</td><td>ln(e)=1</td></tr>
+      <tr><td>log</td><td>Logarytm</td><td>log₁₀ lub log_a</td><td>log(100)=2</td></tr>
+    </tbody>
+  </table>
+
+  <div class="section-label">Statystyka i prawdopodobieństwo</div>
+  <table>
+    <thead><tr><th>Sym.</th><th>Nazwa</th><th>Znaczenie</th><th>Przykład</th></tr></thead>
+    <tbody>
+      <tr><td>P(A)</td><td>Prawdopodobieństwo</td><td>prawdopodobieństwo zdarzenia A</td><td>P(6)=1/6</td></tr>
+      <tr><td>P(A|B)</td><td>Prwdp. warunkowe</td><td>prawdopodobieństwo A gdy B</td><td>P(A|B)=P(A∩B)/P(B)</td></tr>
+      <tr><td>x̄</td><td>Średnia próby</td><td>średnia arytmetyczna wartości</td><td>x̄=(2+3+4)/3=3</td></tr>
+      <tr><td>μ</td><td>Średnia populacji</td><td>teoretyczna średnia</td><td>μ=E[X]</td></tr>
+      <tr><td>σ</td><td>Odch. standardowe</td><td>miara rozproszenia danych</td><td>σ=√(σ²)</td></tr>
+      <tr><td>σ²</td><td>Wariancja</td><td>odch. standardowe do kwadratu</td><td>σ²=Σ(xᵢ−x̄)²/n</td></tr>
+      <tr><td>C(n,k)</td><td>Kombinacja</td><td>wybór k spośród n (bez kolejności)</td><td>C(5,2)=10</td></tr>
+      <tr><td>n!</td><td>Permutacja (silnia)</td><td>liczba permutacji n elementów</td><td>3!=6</td></tr>
+    </tbody>
+  </table>
+
+  <div class="section-label">Wektory i macierze</div>
+  <table>
+    <thead><tr><th>Sym.</th><th>Nazwa</th><th>Znaczenie</th><th>Przykład</th></tr></thead>
+    <tbody>
+      <tr><td>⃗v</td><td>Wektor</td><td>wielkość z kierunkiem i modułem</td><td>⃗v=(3,4)</td></tr>
+      <tr><td>|⃗v|</td><td>Moduł wektora</td><td>długość wektora</td><td>|(3,4)|=5</td></tr>
+      <tr><td>⃗u·⃗v</td><td>Iloczyn skalarny</td><td>Σuᵢvᵢ</td><td>⃗u·⃗v=|u||v|cosθ</td></tr>
+      <tr><td>det(A)</td><td>Wyznacznik</td><td>liczba związana z macierzą kwadratową</td><td>det([[a,b],[c,d]])=ad−bc</td></tr>
+      <tr><td>Aᵀ</td><td>Transpozycja</td><td>macierz z zamienionymi wierszami i kolumnami</td><td>(Aᵀ)ᵢⱼ=Aⱼᵢ</td></tr>
+      <tr><td>A⁻¹</td><td>Macierz odwrotna</td><td>A·A⁻¹=I</td><td>istnieje gdy det(A)≠0</td></tr>
+    </tbody>
+  </table>
+
+  <div class="tip">Następny krok: otwórz swoje 130 Map do Matematyki i zacznij się uczyć. Ten słownik jest Twoim szybkim odniesieniem przez całą drogę.</div>
+</div>
+
+</body>
+</html>

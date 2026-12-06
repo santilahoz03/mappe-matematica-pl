@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Symulacje Egzaminacyjne z Wyjaśnieniami — 30 Symulacji z Komentarzem</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@700;800&family=Nunito+Sans:wght@400;600;700&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Nunito Sans',sans-serif;background:#fffdf8;color:#1a2747}
+@page{size:210mm 297mm;margin:0}
+.page{width:210mm;min-height:297mm;page-break-after:always;padding:11mm 13mm;display:flex;flex-direction:column}
+.page-cover{background:#1a2747;justify-content:center;align-items:center;text-align:center;gap:12px}
+.cover-title{font-family:'Lexend',sans-serif;font-size:25pt;font-weight:800;color:#fde68a;line-height:1.1}
+.cover-sub{font-size:11pt;color:rgba(255,255,255,.75)}
+.cover-badge{background:#fde68a;color:#1a2747;font-weight:800;font-size:10pt;padding:7px 22px;border-radius:50px;margin-top:14px}
+h1{font-family:'Lexend',sans-serif;font-size:14pt;font-weight:800;color:#1a2747;border-bottom:3px solid #fde68a;padding-bottom:5px;margin-bottom:10px}
+h2{font-family:'Lexend',sans-serif;font-size:11pt;font-weight:800;color:#1a2747;margin-bottom:7px;margin-top:12px}
+.sim{margin-bottom:12px;border:1.5px solid #e2e8f0;border-radius:8px;overflow:hidden}
+.sim-header{background:#1a2747;padding:7px 10px;display:flex;align-items:center;gap:10px}
+.sim-num{font-family:'Lexend',sans-serif;font-size:10pt;font-weight:800;color:#fde68a}
+.sim-title{font-size:9.5pt;color:rgba(255,255,255,.9);font-weight:700}
+.sim-tag{margin-left:auto;background:#fde68a;color:#1a2747;font-size:7.5pt;font-weight:800;padding:2px 8px;border-radius:50px}
+.sim-body{padding:9px 11px}
+.sim-q{font-size:9.5pt;font-weight:700;color:#1a2747;margin-bottom:5px}
+.sim-step{display:flex;gap:8px;margin-bottom:4px;align-items:flex-start}
+.step-num{background:#1a2747;color:#fde68a;font-weight:800;font-size:8pt;width:18px;height:18px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+.step-text{font-size:9pt;color:#374151;line-height:1.55;flex:1}
+.sim-answer{background:#ecfdf5;border:1px solid #86efac;border-radius:5px;padding:6px 9px;margin-top:6px;font-size:9pt;color:#166534}
+.sim-why{background:#fef3c7;border:1px solid #fde68a;border-radius:5px;padding:6px 9px;margin-top:5px;font-size:8.5pt;color:#78350f}
+.sim-error{background:#fef2f2;border:1px solid #fca5a5;border-radius:5px;padding:6px 9px;margin-top:5px;font-size:8.5pt;color:#991b1b}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+.score-box{background:#f8fafc;border:1.5px solid #1a2747;border-radius:8px;padding:9px 11px}
+.score-title{font-family:'Lexend',sans-serif;font-size:9.5pt;font-weight:800;color:#1a2747;margin-bottom:5px}
+.score-row{display:flex;justify-content:space-between;font-size:8.5pt;border-bottom:1px solid #f1f5f9;padding:3px 0}
+.score-row:last-child{border-bottom:none}
+p{font-size:9.5pt;line-height:1.6;color:#374151;margin-bottom:7px}
+.tip{background:#fef3c7;border:1px solid #fde68a;border-radius:7px;padding:9px 11px;font-size:9pt;color:#78350f;margin:9px 0}
+</style>
+</head>
+<body>
+
+<!-- Okładka -->
+<div class="page page-cover">
+  <div style="font-size:40pt">📊</div>
+  <div class="cover-title">Symulacje Egzaminacyjne<br>z Wyjaśnieniami</div>
+  <div class="cover-sub">30 symulacji z komentarzem krok po kroku<br>i szczegółowym wyjaśnieniem każdego zadania</div>
+  <div class="cover-badge">130 Map do Matematyki</div>
+</div>
+
+<!-- Jak używać + Tabela wyników -->
+<div class="page">
+  <h1>Jak używać Symulacji Egzaminacyjnych</h1>
+  <p>Ten materiał zawiera <strong>30 zadań w stylu egzaminu maturalnego</strong>, każde z rozwiązaniem z komentarzem krok po kroku. W odróżnieniu od 20 Symulacji w materiale głównym — które pokazują tylko końcowe rozwiązania — tutaj znajdziesz kompletne rozumowanie prowadzące do odpowiedzi.</p>
+  <div class="tip"><strong>Zalecana metoda:</strong> Spróbuj rozwiązać zadanie zanim przeczytasz komentarz. Następnie przeczytaj komentarz i zidentyfikuj, gdzie Twój tok myślenia się rozchodzi. To najskuteczniejszy sposób nauki i korygowania systematycznych błędów.</div>
+
+  <h2>Jak czytać każdą symulację</h2>
+  <div class="grid">
+    <div class="score-box">
+      <div class="score-title">Struktura komentarza</div>
+      <div class="score-row"><span>❓ Pytanie</span><span>Treść zadania</span></div>
+      <div class="score-row"><span>→ Kroki</span><span>Tok rozumowania</span></div>
+      <div class="score-row"><span>✅ Odpowiedź</span><span>Rozwiązanie końcowe</span></div>
+      <div class="score-row"><span>💡 Dlaczego</span><span>Kluczowy koncept</span></div>
+      <div class="score-row"><span>⚠️ Błąd</span><span>Częsta pułapka</span></div>
+    </div>
+    <div class="score-box">
+      <div class="score-title">Tabela wyników</div>
+      <div class="score-row"><span>Odpowiedź prawidłowa</span><span style="color:#166534;font-weight:700">+1 pkt</span></div>
+      <div class="score-row"><span>Odpowiedź pominięta</span><span style="color:#ca8a04;font-weight:700">0 pkt</span></div>
+      <div class="score-row"><span>Odpowiedź błędna</span><span style="color:#991b1b;font-weight:700">0 pkt</span></div>
+      <div class="score-row"><span>Wynik łączny</span><span>Suma punktów +1</span></div>
+      <div class="score-row"><span>Strategia</span><span>Pomiń jeśli nie wiesz</span></div>
+    </div>
+  </div>
+
+  <h2>Rozkład 30 symulacji według obszaru</h2>
+  <div class="grid">
+    <div><div class="score-box"><div class="score-title">Obszar tematyczny</div>
+      <div class="score-row"><span>Algebra (Sym. 1–8)</span><span>8 zadań</span></div>
+      <div class="score-row"><span>Geometria (Sym. 9–15)</span><span>7 zadań</span></div>
+      <div class="score-row"><span>Funkcje (Sym. 16–21)</span><span>6 zadań</span></div>
+      <div class="score-row"><span>Trygonometria (Sym. 22–25)</span><span>4 zadania</span></div>
+      <div class="score-row"><span>Analiza (Sym. 26–28)</span><span>3 zadania</span></div>
+      <div class="score-row"><span>Prawdopodobieństwo (Sym. 29–30)</span><span>2 zadania</span></div>
+    </div></div>
+    <div><div class="score-box"><div class="score-title">Poziom trudności</div>
+      <div class="score-row"><span>Poziom 1 (podstawowy)</span><span>Sym. 1–10</span></div>
+      <div class="score-row"><span>Poziom 2 (średni)</span><span>Sym. 11–22</span></div>
+      <div class="score-row"><span>Poziom 3 (zaawansowany)</span><span>Sym. 23–30</span></div>
+    </div></div>
+  </div>
+</div>
+
+<!-- Symulacje 1-5: Algebra podstawowa -->
+<div class="page">
+  <h1>Symulacje 1–5 — Algebra Podstawowa</h1>
+
+  <div class="sim">
+    <div class="sim-header"><div class="sim-num">SYM 1</div><div class="sim-title">Równanie kwadratowe</div><div class="sim-tag">Poziom 1</div></div>
+    <div class="sim-body">
+      <div class="sim-q">Ile rzeczywistych rozwiązań ma równanie 3x² − 6x + 3 = 0?</div>
+      <div class="sim-step"><div class="step-num">1</div><div class="step-text">Obliczam wyróżnik: Δ = b² − 4ac = (−6)² − 4·3·3 = 36 − 36 = 0</div></div>
+      <div class="sim-step"><div class="step-num">2</div><div class="step-text">Ponieważ Δ = 0, równanie ma jedno podwójne rozwiązanie rzeczywiste: x = −b/(2a) = 6/6 = 1</div></div>
+      <div class="sim-answer">✅ Jedno rozwiązanie rzeczywiste (x = 1, podwójne)</div>
+      <div class="sim-why">💡 Δ = 0 → parabolą jest styczna do osi x w jednym punkcie</div>
+      <div class="sim-error">⚠️ Częsty błąd: mylenie "rozwiązania podwójnego" z "dwoma rozwiązaniami"</div>
+    </div>
+  </div>
+
+  <div class="sim">
+    <div class="sim-header"><div class="sim-num">SYM 2</div><div class="sim-title">Wzory skróconego mnożenia</div><div class="sim-tag">Poziom 1</div></div>
+    <div class="sim-body">
+      <div class="sim-q">Ile wynosi (3x − 2)²?</div>
+      <div class="sim-step"><div class="step-num">1</div><div class="step-text">Wzór na kwadrat dwumianu: (a − b)² = a² − 2ab + b²</div></div>
+      <div class="sim-step"><div class="step-num">2</div><div class="step-text">Podstawiam a = 3x i b = 2: (3x)² − 2·(3x)·2 + 2² = 9x² − 12x + 4</div></div>
+      <div class="sim-answer">✅ 9x² − 12x + 4</div>
+      <div class="sim-why">💡 Wyraz środkowy to zawsze 2ab, znak zależy od znaku w dwumianie</div>
+      <div class="sim-error">⚠️ Błąd: (3x − 2)² ≠ 9x² − 4 (pominięcie wyrazu 2ab)</div>
+    </div>
+  </div>
+
+  <div class="sim">
+    <div class="sim-header"><div class="sim-num">SYM 3</div><div class="sim-title">Układy równań liniowych</div><div class="sim-tag">Poziom 1</div></div>
+    <div class="sim-body">
+      <div class="sim-q">Rozwiąż układ: {2x + y = 7; x − y = 2}</div>
+      <div class="sim-step"><div class="step-num">1</div><div class="step-text">Sumuję oba równania: (2x+y)+(x−y) = 7+2 → 3x = 9 → x = 3</div></div>
+      <div class="sim-step"><div class="step-num">2</div><div class="step-text">Podstawiam do pierwszego: 2·3 + y = 7 → y = 7 − 6 = 1</div></div>
+      <div class="sim-answer">✅ x = 3, y = 1</div>
+      <div class="sim-why">💡 Metoda eliminacji działa, gdy współczynniki jednej zmiennej znoszą się przez dodanie równań</div>
+    </div>
+  </div>
+
+  <div class="sim">
+    <div class="sim-header"><div class="sim-num">SYM 4</div><div class="sim-title">Nierówność kwadratowa</div><div class="sim-tag">Poziom 1</div></div>
+    <div class="sim-body">
+      <div class="sim-q">Rozwiąż: x² − 5x + 6 > 0</div>
+      <div class="sim-step"><div class="step-num">1</div><div class="step-text">Szukam pierwiastków: x² − 5x + 6 = 0 → x = (5±√(25−24))/2 = (5±1)/2 → x₁=2, x₂=3</div></div>
+      <div class="sim-step"><div class="step-num">2</div><div class="step-text">a=1>0 → trójmian jest dodatni na zewnątrz pierwiastków: x&lt;2 lub x>3</div></div>
+      <div class="sim-answer">✅ x ∈ (−∞, 2) ∪ (3, +∞)</div>
+      <div class="sim-why">💡 Dla a>0: trójmian jest dodatni na zewnątrz, ujemny między pierwiastkami. Dla a&lt;0: odwrotnie.</div>
+    </div>
+  </div>
+
+  <div class="sim">
+    <div class="sim-header"><div class="sim-num">SYM 5</div><div class="sim-title">Wartość bezwzględna</div><div class="sim-tag">Poziom 1</div></div>
+    <div class="sim-body">
+      <div class="sim-q">Rozwiąż |2x − 1| = 3</div>
+      <div class="sim-step"><div class="step-num">1</div><div class="step-text">|2x−1| = 3 oznacza 2x−1 = 3 lub 2x−1 = −3</div></div>
+      <div class="sim-step"><div class="step-num">2</div><div class="step-text">Przypadek 1: 2x−1=3 → 2x=4 → x=2. Przypadek 2: 2x−1=−3 → 2x=−2 → x=−1</div></div>
+      <div class="sim-answer">✅ x = 2 lub x = −1</div>
+    </div>
+  </div>
+</div>
+
+<!-- Symulacje 6-10 -->
+<div class="page">
+  <h1>Symulacje 6–10 — Algebra Zaawansowana</h1>
+
+  <div class="sim">
+    <div class="sim-header"><div class="sim-num">SYM 6</div><div class="sim-title">Równanie logarytmiczne</div><div class="sim-tag">Poziom 2</div></div>
+    <div class="sim-body">
+      <div class="sim-q">Rozwiąż: log₃(x+1) = 2</div>
+      <div class="sim-step"><div class="step-num">1</div><div class="step-text">Zapisuję w postaci wykładniczej: 3² = x+1 → 9 = x+1 → x = 8</div></div>
+      <div class="sim-step"><div class="step-num">2</div><div class="step-text">Sprawdzam warunek istnienia: x+1 = 9 > 0 ✓</div></div>
+      <div class="sim-answer">✅ x = 8</div>
+      <div class="sim-why">💡 log_a(b) = c ↔ aᶜ = b. Zawsze sprawdzać, czy argument logarytmu jest dodatni.</div>
+    </div>
+  </div>
+
+  <div class="sim">
+    <div class="sim-header"><div class="sim-num">SYM 7</div><div class="sim-title">Równanie wykładnicze</div><div class="sim-tag">Poziom 2</div></div>
+    <div class="sim-body">
+      <div class="sim-q">Rozwiąż: 4^x = 32</div>
+      <div class="sim-step"><div class="step-num">1</div><div class="step-text">Zapisuję wszystko w podstawie 2: 4^x = (2²)^x = 2^(2x) i 32 = 2⁵</div></div>
+      <div class="sim-step"><div class="step-num">2</div><div class="step-text">Ta sama podstawa → przyrównuję wykładniki: 2x = 5 → x = 5/2</div></div>
+      <div class="sim-answer">✅ x = 5/2 = 2,5</div>
+      <div class="sim-why">💡 Strategia: sprowadzić wszystko do tej samej podstawy, następnie przyrównać wykładniki</div>
+    </div>
+  </div>
+
+  <div class="sim">
+    <div class="sim-header"><div class="sim-num">SYM 8</div><div class="sim-title">Faktoryzacja</div><div class="sim-tag">Poziom 2</div></div>
+    <div class="sim-body">
+      <div class="sim-q">Rozłóż na czynniki: 2x³ − 8x</div>
+      <div class="sim-step"><div class="step-num">1</div><div class="step-text">Wyciągam wspólny czynnik: 2x(x² − 4)</div></div>
+      <div class="sim-step"><div class="step-num">2</div><div class="step-text">x²−4 to różnica kwadratów: x²−4 = (x+2)(x−2)</div></div>
+      <div class="sim-answer">✅ 2x(x+2)(x−2)</div>
+      <div class="sim-why">💡 Zawsze w pierwszym kroku próbuj wyciągnąć wspólne czynniki</div>
+    </div>
+  </div>
+
+  <div class="sim">
+    <div class="sim-header"><div class="sim-num">SYM 9</div><div class="sim-title">Ciąg arytmetyczny</div><div class="sim-tag">Poziom 2</div></div>
+    <div class="sim-body">
+      <div class="sim-q">W ciągu arytmetycznym pierwszy wyraz wynosi 3, a różnica to 4. Jaki jest dziesiąty wyraz?</div>
+      <div class="sim-step"><div class="step-num">1</div><div class="step-text">Wzór na n-ty wyraz: aₙ = a₁ + (n−1)·d</div></div>
+      <div class="sim-step"><div class="step-num">2</div><div class="step-text">a₁₀ = 3 + (10−1)·4 = 3 + 36 = 39</div></div>
+      <div class="sim-answer">✅ a₁₀ = 39</div>
+    </div>
+  </div>
+
+  <div class="sim">
+    <div class="sim-header"><div class="sim-num">SYM 10</div><div class="sim-title">Ciąg geometryczny</div><div class="sim-tag">Poziom 2</div></div>
+    <div class="sim-body">
+      <div class="sim-q">Ciąg geometryczny ma pierwszy wyraz 2 i iloraz 3. Ile wynosi suma pierwszych 4 wyrazów?</div>
+      <div class="sim-step"><div class="step-num">1</div><div class="step-text">Wzór na sumę: Sₙ = a₁·(qⁿ−1)/(q−1) dla q≠1</div></div>
+      <div class="sim-step"><div class="step-num">2</div><div class="step-text">S₄ = 2·(3⁴−1)/(3−1) = 2·(81−1)/2 = 80</div></div>
+      <div class="sim-answer">✅ S₄ = 80</div>
+    </div>
+  </div>
+</div>
+
+<!-- Symulacje 11-16: Geometria analityczna -->
+<div class="page">
+  <h1>Symulacje 11–16 — Geometria Analityczna</h1>
+
+  <div class="sim">
+    <div class="sim-header"><div class="sim-num">SYM 11</div><div class="sim-title">Prosta i współczynnik kierunkowy</div><div class="sim-tag">Poziom 1</div></div>
+    <div class="sim-body">
+      <div class="sim-q">Jaki jest współczynnik kierunkowy prostej przechodzącej przez A(1,3) i B(4,9)?</div>
+      <div class="sim-step"><div class="step-num">1</div><div class="step-text">m = (y₂−y₁)/(x₂−x₁) = (9−3)/(4−1) = 6/3 = 2</div></div>
+      <div class="sim-answer">✅ m = 2</div>
+      <div class="sim-why">💡 Współczynnik kierunkowy mierzy, o ile "wznosi się" prosta na każdą jednostkę poziomą. m=2 → rośnie o 2 jednostki na każdą jednostkę w prawo.</div>
+    </div>
+  </div>
+
+  <div class="sim">
+    <div class="sim-header"><div class="sim-num">SYM 12</div><div class="sim-title">Odległość między punktami</div><div class="sim-tag">Poziom 1</div></div>
+    <div class="sim-body">
+      <div class="sim-q">Oblicz odległość między P(0,0) i Q(3,4).</div>
+      <div class="sim-step"><div class="step-num">1</div><div class="step-text">d = √((x₂−x₁)² + (y₂−y₁)²) = √((3−0)² + (4−0)²) = √(9+16) = √25</div></div>
+      <div class="sim-answer">✅ d = 5</div>
+      <div class="sim-why">💡 Trójka 3-4-5 to klasyczna "trójka pitagorejska" — spotkasz ją często</div>
+    </div>
+  </div>
+
+  <div class="sim">
+    <div class="sim-header"><div class="sim-num">SYM 13</div><div class="sim-title">Przecięcie prostych</div><div class="sim-tag">Poziom 2</div></div>
+    <div class="sim-body">
+      <div class="sim-q">Znajdź punkt przecięcia y=2x+1 i y=−x+4.</div>
+      <div class="sim-step"><div class="step-num">1</div><div class="step-text">Przyrównuję wyrażenia: 2x+1 = −x+4 → 3x = 3 → x = 1</div></div>
+      <div class="sim-step"><div class="step-num">2</div><div class="step-text">y = 2·1+1 = 3</div></div>
+      <div class="sim-answer">✅ Punkt (1, 3)</div>
+    </div>
+  </div>
+
+  <div class="sim">
+    <div class="sim-header"><div class="sim-num">SYM 14</div><div class="sim-title">Wierzchołek paraboli</div><div class="sim-tag">Poziom 2</div></div>
+    <div class="sim-body">
+      <div class="sim-q">Jaki jest wierzchołek paraboli y = 2x² − 4x + 1?</div>
+      <div class="sim-step"><div class="step-num">1</div><div class="step-text">Odcięta wierzchołka: xᵥ = −b/(2a) = −(−4)/(2·2) = 4/4 = 1</div></div>
+      <div class="sim-step"><div class="step-num">2</div><div class="step-text">Rzędna: yᵥ = 2(1)²−4(1)+1 = 2−4+1 = −1</div></div>
+      <div class="sim-answer">✅ Wierzchołek V(1, −1)</div>
+    </div>
+  </div>
+
+  <div class="sim">
+    <div class="sim-header"><div class="sim-num">SYM 15</div><div class="sim-title">Proste równoległe i prostopadłe</div><div class="sim-tag">Poziom 2</div></div>
+    <div class="sim-body">
+      <div class="sim-q">Napisz równanie prostej prostopadłej do y=3x−2 przechodzącej przez (0,1).</div>
+      <div class="sim-step"><div class="step-num">1</div><div class="step-text">Prosta ma współczynnik m=3. Prostopadła: m'=−1/3</div></div>
+      <div class="sim-step"><div class="step-num">2</div><div class="step-text">Przechodzi przez (0,1): y−1 = −(1/3)(x−0) → y = −x/3 + 1</div></div>
+      <div class="sim-answer">✅ y = −x/3 + 1</div>
+    </div>
+  </div>
+
+  <div class="sim">
+    <div class="sim-header"><div class="sim-num">SYM 16</div><div class="sim-title">Okrąg</div><div class="sim-tag">Poziom 2</div></div>
+    <div class="sim-body">
+      <div class="sim-q">Napisz równanie okręgu o środku C(2,−1) i promieniu r=3.</div>
+      <div class="sim-step"><div class="step-num">1</div><div class="step-text">Postać kanoniczna: (x−a)²+(y−b)²=r²</div></div>
+      <div class="sim-step"><div class="step-num">2</div><div class="step-text">(x−2)²+(y+1)²=9</div></div>
+      <div class="sim-answer">✅ (x−2)² + (y+1)² = 9</div>
+    </div>
+  </div>
+</div>
+
+<!-- Symulacje 17-22: Funkcje i Trygonometria -->
+<div class="page">
+  <h1>Symulacje 17–22 — Funkcje i Trygonometria</h1>
+
+  <div class="sim">
+    <div class="sim-header"><div class="sim-num">SYM 17</div><div class="sim-title">Dziedzina funkcji</div><div class="sim-tag">Poziom 2</div></div>
+    <div class="sim-body">
+      <div class="sim-q">Znajdź dziedzinę f(x) = 1/(x² − 4)</div>
+      <div class="sim-step"><div class="step-num">1</div><div class="step-text">Mianownik nie może być zerem: x²−4 ≠ 0 → x ≠ ±2</div></div>
+      <div class="sim-answer">✅ Df = ℝ \ {−2, 2} = (−∞,−2)∪(−2,2)∪(2,+∞)</div>
+    </div>
+  </div>
+
+  <div class="sim">
+    <div class="sim-header"><div class="sim-num">SYM 18</div><div class="sim-title">Funkcja odwrotna</div><div class="sim-tag">Poziom 2</div></div>
+    <div class="sim-body">
+      <div class="sim-q">Znajdź funkcję odwrotną do f(x) = 3x − 5.</div>
+      <div class="sim-step"><div class="step-num">1</div><div class="step-text">Zapisuję y = 3x−5, następnie zamieniam x i y: x = 3y−5</div></div>
+      <div class="sim-step"><div class="step-num">2</div><div class="step-text">Wyznaczam y: y = (x+5)/3</div></div>
+      <div class="sim-answer">✅ f⁻¹(x) = (x+5)/3</div>
+    </div>
+  </div>
+
+  <div class="sim">
+    <div class="sim-header"><div class="sim-num">SYM 19</div><div class="sim-title">Asymptoty</div><div class="sim-tag">Poziom 2</div></div>
+    <div class="sim-body">
+      <div class="sim-q">Znajdź asymptoty f(x) = (2x+1)/(x−3)</div>
+      <div class="sim-step"><div class="step-num">1</div><div class="step-text">Asymptota pionowa: x=3 (gdzie mianownik wynosi zero)</div></div>
+      <div class="sim-step"><div class="step-num">2</div><div class="step-text">Asymptota pozioma: lim(x→∞) (2x+1)/(x−3) = 2 → y = 2</div></div>
+      <div class="sim-answer">✅ Asymptota pionowa x=3, pozioma y=2</div>
+    </div>
+  </div>
+
+  <div class="sim">
+    <div class="sim-header"><div class="sim-num">SYM 20</div><div class="sim-title">Sinus i cosinus kątów szczególnych</div><div class="sim-tag">Poziom 1</div></div>
+    <div class="sim-body">
+      <div class="sim-q">Ile wynosi sin(120°) + cos(60°)?</div>
+      <div class="sim-step"><div class="step-num">1</div><div class="step-text">sin(120°) = sin(180°−60°) = sin(60°) = √3/2</div></div>
+      <div class="sim-step"><div class="step-num">2</div><div class="step-text">cos(60°) = 1/2</div></div>
+      <div class="sim-step"><div class="step-num">3</div><div class="step-text">Suma: √3/2 + 1/2 = (√3+1)/2</div></div>
+      <div class="sim-answer">✅ (√3 + 1)/2</div>
+      <div class="sim-why">💡 sin(180°−α) = sin(α) — symetria względem 90° zachowuje sinus</div>
+    </div>
+  </div>
+
+  <div class="sim">
+    <div class="sim-header"><div class="sim-num">SYM 21</div><div class="sim-title">Równanie trygonometryczne</div><div class="sim-tag">Poziom 2</div></div>
+    <div class="sim-body">
+      <div class="sim-q">Rozwiąż cos(x) = √2/2 dla x ∈ [0, 2π]</div>
+      <div class="sim-step"><div class="step-num">1</div><div class="step-text">cos(x) = √2/2 → x = π/4 (pierwsza ćwiartka)</div></div>
+      <div class="sim-step"><div class="step-num">2</div><div class="step-text">Drugie rozwiązanie: x = 2π − π/4 = 7π/4 (symetria czwartej ćwiartki)</div></div>
+      <div class="sim-answer">✅ x = π/4 i x = 7π/4</div>
+    </div>
+  </div>
+
+  <div class="sim">
+    <div class="sim-header"><div class="sim-num">SYM 22</div><div class="sim-title">Twierdzenie sinusów</div><div class="sim-tag">Poziom 2</div></div>
+    <div class="sim-body">
+      <div class="sim-q">W trójkącie ABC: a=6, sinA=1/2, sinB=√3/2. Ile wynosi b?</div>
+      <div class="sim-step"><div class="step-num">1</div><div class="step-text">Twierdzenie sinusów: a/sinA = b/sinB</div></div>
+      <div class="sim-step"><div class="step-num">2</div><div class="step-text">b = a·sinB/sinA = 6·(√3/2)/(1/2) = 6√3</div></div>
+      <div class="sim-answer">✅ b = 6√3</div>
+    </div>
+  </div>
+</div>
+
+<!-- Symulacje 23-27: Zaawansowane -->
+<div class="page">
+  <h1>Symulacje 23–27 — Poziom Zaawansowany</h1>
+
+  <div class="sim">
+    <div class="sim-header"><div class="sim-num">SYM 23</div><div class="sim-title">Pochodna — reguła łańcuchowa</div><div class="sim-tag">Poziom 3</div></div>
+    <div class="sim-body">
+      <div class="sim-q">Oblicz f'(x) jeśli f(x) = sin(3x² + 1)</div>
+      <div class="sim-step"><div class="step-num">1</div><div class="step-text">Funkcja złożona: g(x)=sin(u) gdzie u=3x²+1</div></div>
+      <div class="sim-step"><div class="step-num">2</div><div class="step-text">f'(x) = cos(u)·u' = cos(3x²+1)·6x</div></div>
+      <div class="sim-answer">✅ f'(x) = 6x·cos(3x² + 1)</div>
+      <div class="sim-why">💡 Reguła łańcuchowa: (f∘g)'(x) = f'(g(x))·g'(x)</div>
+    </div>
+  </div>
+
+  <div class="sim">
+    <div class="sim-header"><div class="sim-num">SYM 24</div><div class="sim-title">Badanie funkcji — ekstrema</div><div class="sim-tag">Poziom 3</div></div>
+    <div class="sim-body">
+      <div class="sim-q">Znajdź punkty stacjonarne f(x) = x³ − 3x + 2 i sklasyfikuj je.</div>
+      <div class="sim-step"><div class="step-num">1</div><div class="step-text">f'(x) = 3x² − 3 = 0 → x² = 1 → x = ±1</div></div>
+      <div class="sim-step"><div class="step-num">2</div><div class="step-text">f''(x) = 6x. f''(1) = 6 > 0 → minimum lokalne w x=1. f''(−1) = −6 &lt; 0 → maksimum lokalne w x=−1</div></div>
+      <div class="sim-step"><div class="step-num">3</div><div class="step-text">f(1) = 1−3+2 = 0 (minimum), f(−1) = −1+3+2 = 4 (maksimum)</div></div>
+      <div class="sim-answer">✅ Maksimum w (−1, 4), minimum w (1, 0)</div>
+    </div>
+  </div>
+
+  <div class="sim">
+    <div class="sim-header"><div class="sim-num">SYM 25</div><div class="sim-title">Całka oznaczona</div><div class="sim-tag">Poziom 3</div></div>
+    <div class="sim-body">
+      <div class="sim-q">Oblicz ∫₀¹ (3x² − 2x + 1) dx</div>
+      <div class="sim-step"><div class="step-num">1</div><div class="step-text">Wyznaczam pierwotną: F(x) = x³ − x² + x</div></div>
+      <div class="sim-step"><div class="step-num">2</div><div class="step-text">Stosuję Twierdzenie Newtona-Leibniza: F(1)−F(0) = (1−1+1)−(0) = 1</div></div>
+      <div class="sim-answer">✅ ∫₀¹ (3x² − 2x + 1) dx = 1</div>
+    </div>
+  </div>
+
+  <div class="sim">
+    <div class="sim-header"><div class="sim-num">SYM 26</div><div class="sim-title">Pole między dwiema krzywymi</div><div class="sim-tag">Poziom 3</div></div>
+    <div class="sim-body">
+      <div class="sim-q">Oblicz pole między y = x² i y = x na [0,1].</div>
+      <div class="sim-step"><div class="step-num">1</div><div class="step-text">Na [0,1]: x ≥ x² (sprawdzenie: dla x=0,5: x=0,5 > x²=0,25 ✓)</div></div>
+      <div class="sim-step"><div class="step-num">2</div><div class="step-text">P = ∫₀¹ (x−x²)dx = [x²/2 − x³/3]₀¹ = (1/2 − 1/3) = 1/6</div></div>
+      <div class="sim-answer">✅ Pole = 1/6</div>
+    </div>
+  </div>
+
+  <div class="sim">
+    <div class="sim-header"><div class="sim-num">SYM 27</div><div class="sim-title">Granica — postać nieoznaczona</div><div class="sim-tag">Poziom 3</div></div>
+    <div class="sim-body">
+      <div class="sim-q">Oblicz lim(x→2) (x² − 4)/(x − 2)</div>
+      <div class="sim-step"><div class="step-num">1</div><div class="step-text">Podstawiając x=2 otrzymuję 0/0 (postać nieoznaczona). Faktoryzuję: x²−4 = (x+2)(x−2)</div></div>
+      <div class="sim-step"><div class="step-num">2</div><div class="step-text">lim(x→2) (x+2)(x−2)/(x−2) = lim(x→2) (x+2) = 4</div></div>
+      <div class="sim-answer">✅ Granica = 4</div>
+      <div class="sim-why">💡 Dla 0/0: uprościć wspólny czynnik, który się zeruje</div>
+    </div>
+  </div>
+</div>
+
+<!-- Symulacje 28-30: Prawdopodobieństwo i Statystyka -->
+<div class="page">
+  <h1>Symulacje 28–30 — Prawdopodobieństwo i Podsumowanie</h1>
+
+  <div class="sim">
+    <div class="sim-header"><div class="sim-num">SYM 28</div><div class="sim-title">Prawdopodobieństwo złożone</div><div class="sim-tag">Poziom 2</div></div>
+    <div class="sim-body">
+      <div class="sim-q">Rzucam dwiema kostkami. Jakie jest prawdopodobieństwo, że suma wyniesie 7?</div>
+      <div class="sim-step"><div class="step-num">1</div><div class="step-text">Wszystkich możliwych wyników: 6×6 = 36</div></div>
+      <div class="sim-step"><div class="step-num">2</div><div class="step-text">Wyniki sprzyjające (suma=7): (1,6)(2,5)(3,4)(4,3)(5,2)(6,1) → 6 wyników</div></div>
+      <div class="sim-step"><div class="step-num">3</div><div class="step-text">P = 6/36 = 1/6</div></div>
+      <div class="sim-answer">✅ P = 1/6 ≈ 16,7%</div>
+      <div class="sim-why">💡 Suma 7 jest najczęstszą sumą przy rzucie dwiema kostkami — warto to wiedzieć do szybkich szacunków</div>
+    </div>
+  </div>
+
+  <div class="sim">
+    <div class="sim-header"><div class="sim-num">SYM 29</div><div class="sim-title">Kombinacje</div><div class="sim-tag">Poziom 2</div></div>
+    <div class="sim-body">
+      <div class="sim-q">Na ile sposobów mogę wybrać 3 uczniów z grupy 8 do zespołu?</div>
+      <div class="sim-step"><div class="step-num">1</div><div class="step-text">Używam kombinacji (kolejność nie ma znaczenia): C(8,3) = 8!/(3!·5!)</div></div>
+      <div class="sim-step"><div class="step-num">2</div><div class="step-text">C(8,3) = (8·7·6)/(3·2·1) = 336/6 = 56</div></div>
+      <div class="sim-answer">✅ 56 sposobów</div>
+      <div class="sim-error">⚠️ Gdyby kolejność miała znaczenie (prezes, wiceprezes, sekretarz), użyto by permutacji: 8·7·6=336</div>
+    </div>
+  </div>
+
+  <div class="sim">
+    <div class="sim-header"><div class="sim-num">SYM 30</div><div class="sim-title">Statystyka: średnia i odchylenie</div><div class="sim-tag">Poziom 2</div></div>
+    <div class="sim-body">
+      <div class="sim-q">Oceny 5 uczniów: 6, 7, 8, 7, 7. Oblicz średnią i odchylenie standardowe.</div>
+      <div class="sim-step"><div class="step-num">1</div><div class="step-text">Średnia: x̄ = (6+7+8+7+7)/5 = 35/5 = 7</div></div>
+      <div class="sim-step"><div class="step-num">2</div><div class="step-text">Wariancja: σ² = [(6−7)²+(7−7)²+(8−7)²+(7−7)²+(7−7)²]/5 = (1+0+1+0+0)/5 = 2/5 = 0,4</div></div>
+      <div class="sim-step"><div class="step-num">3</div><div class="step-text">Odchylenie standardowe: σ = √0,4 ≈ 0,63</div></div>
+      <div class="sim-answer">✅ Średnia = 7, Odchylenie standardowe ≈ 0,63</div>
+    </div>
+  </div>
+
+  <div class="tip" style="margin-top:14px"><strong>Następny krok:</strong> wróć do 130 Map do Matematyki i przestudiuj moduły z symulacji, w których popełniłeś błędy. Dla każdego błędu zidentyfikuj odpowiedni moduł i przeczytaj go ponownie zanim powtórzysz symulację.</div>
+</div>
+
+</body>
+</html>

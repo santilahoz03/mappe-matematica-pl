@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Karta Wzorów Do Druku (A4)</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@700;800&family=Nunito+Sans:wght@400;600;700&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Nunito Sans',sans-serif;background:#fffdf8;color:#1a2747}
+@page{size:210mm 297mm;margin:0}
+.page{width:210mm;min-height:297mm;page-break-after:always;padding:10mm 12mm;display:flex;flex-direction:column}
+.page-cover{background:#1a2747;justify-content:center;align-items:center;text-align:center;gap:14px}
+.cover-title{font-family:'Lexend',sans-serif;font-size:24pt;font-weight:800;color:#fde68a;line-height:1.1}
+.cover-sub{font-size:11pt;color:rgba(255,255,255,.75)}
+.cover-badge{background:#fde68a;color:#1a2747;font-weight:800;font-size:10pt;padding:7px 22px;border-radius:50px;margin-top:14px}
+h1{font-family:'Lexend',sans-serif;font-size:11pt;font-weight:800;color:#1a2747;border-bottom:3px solid #fde68a;padding-bottom:4px;margin-bottom:8px;margin-top:10px}
+.section-label{font-family:'Lexend',sans-serif;font-size:9.5pt;font-weight:800;color:#ca8a04;margin-bottom:5px;margin-top:8px;text-transform:uppercase;letter-spacing:.5px}
+.formula-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:5px;margin-bottom:4px}
+.formula-grid-2{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-bottom:4px}
+.formula-box{background:#f8fafc;border:1.5px solid #e2e8f0;border-radius:6px;padding:5px 7px}
+.formula-1col{background:#f8fafc;border:1.5px solid #e2e8f0;border-radius:6px;padding:5px 7px;margin-bottom:5px}
+.f-name{font-size:7.5pt;font-weight:700;color:#ca8a04;margin-bottom:2px}
+.f-formula{font-family:'Courier New',monospace;font-size:9pt;font-weight:700;color:#1a2747;line-height:1.4}
+.f-note{font-size:7pt;color:#6b7280;margin-top:2px}
+.tip{background:#fef3c7;border:1px solid #fde68a;border-radius:6px;padding:6px 10px;font-size:8.5pt;color:#78350f;margin-top:8px}
+</style>
+</head>
+<body>
+
+<!-- Okładka -->
+<div class="page page-cover">
+  <div style="font-size:40pt">📐</div>
+  <div class="cover-title">Karta Wzorów<br>Do Druku (A4)</div>
+  <div class="cover-sub">Niezbędne wzory do matury i egzaminu maturalnego<br>na jednej kartce</div>
+  <div class="cover-badge">130 Map do Matematyki</div>
+</div>
+
+<!-- Strona 1: Algebra, Równania, Geometria analityczna, Geometria płaska -->
+<div class="page">
+  <h1>Karta Wzorów — Strona 1</h1>
+
+  <div class="section-label">Algebra podstawowa</div>
+  <div class="formula-grid">
+    <div class="formula-box">
+      <div class="f-name">Kwadrat sumy</div>
+      <div class="f-formula">(a+b)² = a²+2ab+b²</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">Kwadrat różnicy</div>
+      <div class="f-formula">(a−b)² = a²−2ab+b²</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">Różnica kwadratów</div>
+      <div class="f-formula">a²−b² = (a+b)(a−b)</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">Sześcian sumy</div>
+      <div class="f-formula">(a+b)³ = a³+3a²b+3ab²+b³</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">Sześcian różnicy</div>
+      <div class="f-formula">(a−b)³ = a³−3a²b+3ab²−b³</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">Symbol Newtona</div>
+      <div class="f-formula">C(n,k) = n!/(k!(n−k)!)</div>
+    </div>
+  </div>
+
+  <div class="section-label">Równania kwadratowe</div>
+  <div class="formula-grid-2">
+    <div class="formula-box">
+      <div class="f-name">Wzór ogólny</div>
+      <div class="f-formula">x = (−b ± √Δ) / 2a</div>
+      <div class="f-note">Δ = b² − 4ac</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">Wzory Viète'a</div>
+      <div class="f-formula">x₁+x₂ = −b/a<br>x₁·x₂ = c/a</div>
+    </div>
+  </div>
+  <div class="formula-grid">
+    <div class="formula-box">
+      <div class="f-name">Δ &gt; 0</div>
+      <div class="f-formula">Dwa pierwiastki rzeczywiste</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">Δ = 0</div>
+      <div class="f-formula">Jeden podwójny pierwiastek</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">Δ &lt; 0</div>
+      <div class="f-formula">Brak pierwiastków rzeczywistych</div>
+    </div>
+  </div>
+
+  <div class="section-label">Geometria analityczna</div>
+  <div class="formula-grid">
+    <div class="formula-box">
+      <div class="f-name">Odległość AB</div>
+      <div class="f-formula">d = √((x₂−x₁)²+(y₂−y₁)²)</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">Środek odcinka</div>
+      <div class="f-formula">M = ((x₁+x₂)/2, (y₁+y₂)/2)</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">Prosta</div>
+      <div class="f-formula">y = mx + q<br>ax + by + c = 0</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">Wsp. kier. z 2 pkt.</div>
+      <div class="f-formula">m = (y₂−y₁)/(x₂−x₁)</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">Odl. punkt–prosta</div>
+      <div class="f-formula">d = |ax₀+by₀+c| / √(a²+b²)</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">Okrąg</div>
+      <div class="f-formula">(x−a)²+(y−b)²=r²</div>
+    </div>
+  </div>
+  <div class="formula-grid-2">
+    <div class="formula-box">
+      <div class="f-name">Elipsa (postać kanoniczna)</div>
+      <div class="f-formula">x²/a² + y²/b² = 1 (a&gt;b&gt;0)<br>c² = a² − b²</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">Hiperbola (postać kan.)</div>
+      <div class="f-formula">x²/a² − y²/b² = 1<br>asymptoty: y = ±(b/a)x</div>
+    </div>
+  </div>
+
+  <div class="section-label">Geometria płaska</div>
+  <div class="formula-grid">
+    <div class="formula-box">
+      <div class="f-name">Trójkąt: pole</div>
+      <div class="f-formula">P = b·h/2 = (1/2)bc·sinA</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">Trójkąt: Pitagoras</div>
+      <div class="f-formula">a² = b² + c²</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">Trójkąt równoboczny</div>
+      <div class="f-formula">P = (l²√3)/4<br>h = (l√3)/2</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">Okrąg</div>
+      <div class="f-formula">P = πr² · C = 2πr</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">Łuk kołowy</div>
+      <div class="f-formula">l = rα (α w radianach)</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">Wycinek kołowy</div>
+      <div class="f-formula">P = r²α/2</div>
+    </div>
+  </div>
+</div>
+
+<!-- Strona 2: Funkcje, Eksponenty/Log, Tryg, Analiza, Prawdopodobieństwo -->
+<div class="page">
+  <h1>Karta Wzorów — Strona 2</h1>
+
+  <div class="section-label">Funkcje i wykresy</div>
+  <div class="formula-grid">
+    <div class="formula-box">
+      <div class="f-name">Parabola — wierzchołek</div>
+      <div class="f-formula">V = (−b/2a, −Δ/4a)</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">Złożenie</div>
+      <div class="f-formula">(f∘g)(x) = f(g(x))</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">Funckja odwrotna</div>
+      <div class="f-formula">zamień x↔y, rozwiąż dla y</div>
+    </div>
+  </div>
+
+  <div class="section-label">Wykładnicze i logarytmy</div>
+  <div class="formula-grid">
+    <div class="formula-box">
+      <div class="f-name">log_a(BC)</div>
+      <div class="f-formula">= log_a(B) + log_a(C)</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">log_a(B/C)</div>
+      <div class="f-formula">= log_a(B) − log_a(C)</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">log_a(Bⁿ)</div>
+      <div class="f-formula">= n·log_a(B)</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">Zmiana podstawy</div>
+      <div class="f-formula">log_a(b) = ln(b)/ln(a)</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">Potęga wymierna</div>
+      <div class="f-formula">aⁿ/ᵐ = ᵐ√(aⁿ)</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">a^x · a^y</div>
+      <div class="f-formula">= a^(x+y)</div>
+    </div>
+  </div>
+
+  <div class="section-label">Trygonometria</div>
+  <div class="formula-grid">
+    <div class="formula-box">
+      <div class="f-name">Tożsamość podstawowa</div>
+      <div class="f-formula">sin²α + cos²α = 1</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">1 + tan²α</div>
+      <div class="f-formula">= 1/cos²α</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">sin(α±β)</div>
+      <div class="f-formula">= sinα·cosβ ± cosα·sinβ</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">cos(α±β)</div>
+      <div class="f-formula">= cosα·cosβ ∓ sinα·sinβ</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">sin(2α)</div>
+      <div class="f-formula">= 2sinα·cosα</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">cos(2α)</div>
+      <div class="f-formula">= cos²α − sin²α</div>
+    </div>
+  </div>
+  <div class="formula-grid-2">
+    <div class="formula-box">
+      <div class="f-name">Twierdzenie Sinusów</div>
+      <div class="f-formula">a/sinA = b/sinB = c/sinC = 2R</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">Twierdzenie Cosinusów</div>
+      <div class="f-formula">a² = b²+c²−2bc·cosA</div>
+    </div>
+  </div>
+
+  <div class="section-label">Analiza matematyczna</div>
+  <div class="formula-grid">
+    <div class="formula-box">
+      <div class="f-name">(xⁿ)'</div>
+      <div class="f-formula">= n·xⁿ⁻¹</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">(eˣ)'</div>
+      <div class="f-formula">= eˣ</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">(ln x)'</div>
+      <div class="f-formula">= 1/x</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">(sin x)'</div>
+      <div class="f-formula">= cos x</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">(cos x)'</div>
+      <div class="f-formula">= −sin x</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">(f·g)'</div>
+      <div class="f-formula">= f'g + fg'</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">(f/g)'</div>
+      <div class="f-formula">= (f'g−fg')/g²</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">[f(g(x))]'</div>
+      <div class="f-formula">= f'(g(x))·g'(x)</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">∫ₐᵇ f dx</div>
+      <div class="f-formula">= F(b) − F(a)</div>
+    </div>
+  </div>
+
+  <div class="section-label">Prawdopodobieństwo</div>
+  <div class="formula-grid">
+    <div class="formula-box">
+      <div class="f-name">P(A∪B)</div>
+      <div class="f-formula">= P(A)+P(B)−P(A∩B)</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">P(A|B)</div>
+      <div class="f-formula">= P(A∩B)/P(B)</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">P(X=k) dwumian.</div>
+      <div class="f-formula">= C(n,k)·pᵏ·(1−p)ⁿ⁻ᵏ</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">Wariancja σ²</div>
+      <div class="f-formula">= Σ(xᵢ−x̄)²/n</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">Odch. stand. σ</div>
+      <div class="f-formula">= √wariancja</div>
+    </div>
+    <div class="formula-box">
+      <div class="f-name">Twierdzenie Bayesa</div>
+      <div class="f-formula">P(B|A) = P(A|B)P(B)/P(A)</div>
+    </div>
+  </div>
+
+  <div class="tip">Trzymaj tę kartę otwartą podczas nauki z 130 Map. Następny krok: otwórz swój materiał i zacznij od modułu 1.</div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<title>Matematyka na Maturę Ustną — 50 Pytań</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@700;800&family=Nunito+Sans:wght@400;600;700&display=swap');
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Nunito Sans',sans-serif;background:#fffdf8;color:#1a2747}
+@page{size:210mm 297mm;margin:0}
+.page{width:210mm;min-height:297mm;page-break-after:always;padding:12mm 14mm;display:flex;flex-direction:column}
+.page-cover{background:#1a2747;justify-content:center;align-items:center;text-align:center;gap:14px}
+.cover-title{font-family:'Lexend',sans-serif;font-size:26pt;font-weight:800;color:#fde68a;line-height:1.1}
+.cover-sub{font-size:11pt;color:rgba(255,255,255,.75)}
+.cover-badge{background:#fde68a;color:#1a2747;font-weight:800;font-size:10pt;padding:7px 22px;border-radius:50px;margin-top:14px}
+h1{font-family:'Lexend',sans-serif;font-size:16pt;font-weight:800;color:#1a2747;border-bottom:3px solid #fde68a;padding-bottom:6px;margin-bottom:12px}
+h2{font-family:'Lexend',sans-serif;font-size:12pt;font-weight:800;color:#ca8a04;margin-bottom:8px;margin-top:14px}
+p{font-size:10pt;line-height:1.65;color:#374151;margin-bottom:7px}
+.qa{background:#f8fafc;border-left:4px solid #1a2747;border-radius:0 8px 8px 0;padding:10px 12px;margin-bottom:10px}
+.qa .num{font-size:8pt;font-weight:800;color:#ca8a04;text-transform:uppercase;margin-bottom:2px}
+.qa .q{font-family:'Lexend',sans-serif;font-size:11pt;font-weight:800;color:#1a2747;margin-bottom:5px}
+.qa .a{font-size:9.5pt;color:#374151;line-height:1.65}
+.qa .tip{font-size:8.5pt;color:#ca8a04;font-weight:700;margin-top:5px;padding-top:4px;border-top:1px solid #e2e8f0}
+.module-tag{display:inline-block;background:#1a2747;color:#fde68a;font-size:7.5pt;font-weight:800;padding:2px 8px;border-radius:50px;margin-bottom:4px}
+.map-box{background:#1a2747;border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.map-box h3{font-family:'Lexend',sans-serif;font-size:11pt;font-weight:800;color:#fde68a;margin-bottom:8px}
+.map-row{display:grid;grid-template-columns:120px 1fr;gap:6px;margin-bottom:5px;align-items:start}
+.map-label{font-size:9pt;font-weight:700;color:#fde68a}
+.map-links{font-size:9pt;color:rgba(255,255,255,.8)}
+.tip-box{background:#fef3c7;border:1px solid #fde68a;border-radius:8px;padding:10px 12px;font-size:9pt;color:#78350f;margin:10px 0}
+</style>
+</head>
+<body>
+
+<!-- Okładka -->
+<div class="page page-cover">
+  <div style="font-size:40pt">🎓</div>
+  <div class="cover-title">Matematyka<br>na Maturę Ustną</div>
+  <div class="cover-sub">50 typowych pytań ze wzorcową odpowiedzią<br>+ mapa połączeń między modułami</div>
+  <div class="cover-badge">130 Map do Matematyki</div>
+</div>
+
+<!-- Wprowadzenie + Mapa -->
+<div class="page">
+  <h1>Jak używać tego materiału</h1>
+  <p>Ten dokument zawiera <strong>50 typowych pytań z ustnej matury</strong> z matematyki, podzielonych według obszaru tematycznego. Do każdego pytania jest wzorcowa odpowiedź: nie należy jej uczyć się na pamięć, ale używać jako punktu wyjścia do zbudowania własnej odpowiedzi.</p>
+  <div class="tip-box"><strong>Zalecana strategia:</strong> Zanim przeczytasz odpowiedź, spróbuj odpowiedzieć sam/a. Potem porównaj i zidentyfikuj czego brakowało. Ustna matura nagradza tych, którzy potrafią łączyć pojęcia, a nie tych, którzy recytują definicje.</div>
+
+  <div class="map-box">
+    <h3>Mapa połączeń między modułami</h3>
+    <div class="map-row"><div class="map-label">Pytania 1–10</div><div class="map-links">Algebra i równania → powiązane z Modułami 1–2</div></div>
+    <div class="map-row"><div class="map-label">Pytania 11–18</div><div class="map-links">Geometria analityczna → powiązana z Modułami 3–4</div></div>
+    <div class="map-row"><div class="map-label">Pytania 19–26</div><div class="map-links">Funkcje i wykresy → powiązane z Modułami 5–6</div></div>
+    <div class="map-row"><div class="map-label">Pytania 27–34</div><div class="map-links">Trygonometria → powiązana z Modułem 7</div></div>
+    <div class="map-row"><div class="map-label">Pytania 35–42</div><div class="map-links">Analiza (pochodne i całki) → powiązana z Modułami 8–9</div></div>
+    <div class="map-row"><div class="map-label">Pytania 43–50</div><div class="map-links">Prawdopodobieństwo i statystyka → powiązane z Modułami 10–11</div></div>
+  </div>
+</div>
+
+<!-- Pytania 1-10: Algebra -->
+<div class="page">
+  <h1>Pytania 1–10 — Algebra i Równania</h1>
+  <div class="module-tag">Moduły 1–2</div>
+
+  <div class="qa">
+    <div class="num">Pytanie 1</div>
+    <div class="q">Co to jest wyróżnik równania kwadratowego i co wskazuje?</div>
+    <div class="a">Wyróżnik to Δ = b² − 4ac, gdzie a, b, c to współczynniki ax² + bx + c = 0. Jeśli Δ > 0: dwa różne pierwiastki rzeczywiste. Jeśli Δ = 0: jeden podwójny pierwiastek rzeczywisty. Jeśli Δ &lt; 0: brak pierwiastków rzeczywistych (pierwiastki są zespolone sprzężone).</div>
+    <div class="tip">💡 Połącz: „W geometrii analitycznej Δ mówi też czy parabola przecina prostą w 0, 1 lub 2 punktach."</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 2</div>
+    <div class="q">Wyjaśnij Twierdzenie Viète'a.</div>
+    <div class="a">Dla równania ax² + bx + c = 0 z pierwiastkami x₁ i x₂: suma pierwiastków to x₁ + x₂ = −b/a, a iloczyn to x₁ · x₂ = c/a. Przydatne do szybkiego sprawdzenia poprawności znalezionych pierwiastków.</div>
+    <div class="tip">💡 Przykład: 2x² − 5x + 3 = 0 → suma = 5/2, iloczyn = 3/2. Sprawdzenie: x₁=1, x₂=3/2 → suma=5/2 ✓, iloczyn=3/2 ✓.</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 3</div>
+    <div class="q">Kiedy układ dwóch równań liniowych jest oznaczony, nieoznaczony lub sprzeczny?</div>
+    <div class="a">Układ 2×2 jest: oznaczony (jedno rozwiązanie) gdy proste przecinają się w jednym punkcie — różne współczynniki kierunkowe. Nieoznaczony (nieskończenie wiele rozwiązań) gdy proste pokrywają się. Sprzeczny (brak rozwiązań) gdy proste są równoległe — ten sam współczynnik kierunkowy, różne wyrazy wolne. Warunek: wyznacznik macierzy współczynników ≠ 0 ↔ układ oznaczony.</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 4</div>
+    <div class="q">Co to jest wartość bezwzględna i jak rozwiążesz |x − 3| &lt; 5?</div>
+    <div class="a">|x| to odległość x od 0 na osi liczbowej: |x| = x jeśli x ≥ 0, −x jeśli x &lt; 0. Dla |x − 3| &lt; 5: wyrażenie wewnątrz musi być między −5 a 5, więc −5 &lt; x − 3 &lt; 5, czyli −2 &lt; x &lt; 8. Zbiór rozwiązań to przedział otwarty (−2, 8).</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 5</div>
+    <div class="q">Wyjaśnij zasadę znaków w nierównościach.</div>
+    <div class="a">Mnożąc lub dzieląc obie strony nierówności przez liczbę ujemną, kierunek nierówności odwraca się. Np: −2x > 4 ↔ x &lt; −2 (podzieliłem przez −2, więc > staje się &lt;). Nierówności 2. stopnia rozwiązuje się metodą znaku: bada się znak trójmianu względem jego pierwiastków.</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 6</div>
+    <div class="q">Jak rozkładasz wielomian na czynniki? Podaj przykład.</div>
+    <div class="a">Rozkład oznacza zapisanie wielomianu jako iloczynu prostszych czynników. Metody: wyłączanie wspólnego czynnika (np: 3x² − 6x = 3x(x−2)), grupowanie, wzory skróconego mnożenia (a²−b² = (a+b)(a−b)), reguła Hornera dla pierwiastków wymiernych. Np: x³ − x² − 2x = x(x²−x−2) = x(x−2)(x+1).</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 7</div>
+    <div class="q">Kiedy istnieją pierwiastki równania niedomykalnego √(2x+1) = x−1?</div>
+    <div class="a">Warunek istnienia: wyrażenie pod pierwiastkiem musi być ≥ 0, a prawa strona ≥ 0. Dla √(2x+1) = x−1: warunki 2x+1 ≥ 0 (x ≥ −½) i x−1 ≥ 0 (x ≥ 1). Podnoszę do kwadratu: 2x+1 = (x−1)², czyli 2x+1 = x²−2x+1, czyli x²−4x = 0, x(x−4) = 0. Rozwiązania x=0 i x=4. Tylko x=4 spełnia warunki początkowe.</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 8</div>
+    <div class="q">Wyjaśnij dzielenie wielomianów regułą Hornera.</div>
+    <div class="a">Reguła Hornera pozwala dzielić wielomian P(x) przez dwumian (x−a). Współczynniki ilorazu wyznacza się mnożąc aktualny współczynnik przez a i dodając do następnego współczynnika P(x). Jeśli ostatnia wartość (reszta) = 0, to (x−a) jest czynnikiem P(x). Np: P(x) = x³−2x²−5x+6, a=1: 1 | −2 | −5 | 6 → 1 | −1 | −6 | 0, więc (x−1) jest czynnikiem.</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 9</div>
+    <div class="q">Co to jest potęga o wykładniku wymiernym i jak obliczysz 8^(2/3)?</div>
+    <div class="a">aⁿ/ᵐ = ᵐ√(aⁿ) = (ᵐ√a)ⁿ. Dla 8^(2/3): 8^(2/3) = ³√(8²) = ³√64 = 4. Albo: (³√8)² = 2² = 4. Kolejność wykonywania jest dowolna dla liczb dodatnich, ale druga forma (najpierw pierwiastek, potem potęga) jest zazwyczaj wygodniejsza w obliczeniach ręcznych.</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 10</div>
+    <div class="q">Odpowiedz: ile rzeczywistych rozwiązań ma x⁴ − 5x² + 4 = 0?</div>
+    <div class="a">Podstawiam t = x²: t² − 5t + 4 = 0, Δ = 25−16 = 9 > 0. Rozwiązania t₁=4, t₂=1. Dla t=4: x²=4 → x=±2. Dla t=1: x²=1 → x=±1. Łącznie: 4 różne pierwiastki rzeczywiste: x = ±1, ±2. Ta technika (podstawienie) działa gdy równanie 4. stopnia ma strukturę „dwukwadratową".</div>
+  </div>
+</div>
+
+<!-- Pytania 11-18: Geometria analityczna -->
+<div class="page">
+  <h1>Pytania 11–18 — Geometria Analityczna</h1>
+  <div class="module-tag">Moduły 3–4</div>
+
+  <div class="qa">
+    <div class="num">Pytanie 11</div>
+    <div class="q">Jak wyznaczysz równanie prostej przechodzącej przez dwa punkty?</div>
+    <div class="a">Dla P₁=(x₁,y₁) i P₂=(x₂,y₂) przy x₁≠x₂: współczynnik kierunkowy m = (y₂−y₁)/(x₂−x₁), potem y−y₁ = m(x−x₁). Np: P₁=(1,2), P₂=(3,6): m=(6−2)/(3−1)=2, y−2=2(x−1), y=2x. Jeśli x₁=x₂, prosta jest pionowa: x=x₁.</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 12</div>
+    <div class="q">Jaka jest odległość punktu od prostej i jak jej używasz?</div>
+    <div class="a">d(P,r) = |ax₀+by₀+c| / √(a²+b²) gdzie P=(x₀,y₀) i r: ax+by+c=0. Np: odległość A(2,1) od prostej 3x−4y+1=0: d = |3·2−4·1+1| / √(9+16) = |6−4+1| / 5 = 3/5. Służy do wyznaczania wysokości trójkąta gdy znany jest wierzchołek i bok przeciwległy.</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 13</div>
+    <div class="q">Co to jest parabola i jakie są jej główne cechy?</div>
+    <div class="a">Parabola y = ax²+bx+c to miejsce geometryczne punktów równoodległych od ogniska i kierownicy. Cechy: wierzchołek V=(−b/2a, −Δ/4a); oś symetrii x = −b/2a; ramiona skierowane ku górze jeśli a>0, ku dołowi jeśli a&lt;0; przecina oś x w 0, 1 lub 2 punktach zależnie od znaku Δ.</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 14</div>
+    <div class="q">Wyjaśnij okrąg w układzie współrzędnych.</div>
+    <div class="a">Okrąg ze środkiem C=(a,b) i promieniem r ma równanie (x−a)²+(y−b)²=r². Postać ogólna: x²+y²+Dx+Ey+F=0, gdzie środek=(−D/2, −E/2) i r=√(D²/4+E²/4−F). Warunek istnienia (r>0): D²+E²−4F>0.</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 15</div>
+    <div class="q">Kiedy dwie proste są równoległe? Kiedy prostopadłe?</div>
+    <div class="a">Równoległe: ten sam współczynnik kierunkowy (m₁=m₂) i różne wyrazy wolne. Wyjątek: dwie proste pionowe x=a i x=b są równoległe. Prostopadłe: iloczyn współczynników kierunkowych równy −1 (m₁·m₂=−1). Jeśli jedna jest pionowa (m₁→∞), druga jest pozioma (m₂=0).</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 16</div>
+    <div class="q">Co to jest elipsa? Zapisz jej równanie w postaci kanonicznej.</div>
+    <div class="a">Elipsa to miejsce geometryczne punktów, których suma odległości od dwóch stałych ognisk jest stała (=2a). Postać kanoniczna: x²/a²+y²/b²=1 przy a>b>0. Ogniska leżą na osi większej: F₁=(c,0) i F₂=(−c,0) gdzie c²=a²−b². Ekscentryczność e=c/a zawarta jest między 0 a 1.</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 17</div>
+    <div class="q">Co to jest hiperbola i jak różni się od elipsy?</div>
+    <div class="a">Hiperbola to miejsce geometryczne punktów, których różnica (co do wartości bezwzględnej) odległości od ognisk jest stała (=2a). Równanie kanoniczne: x²/a²−y²/b²=1. Ma dwie asymptoty: y=±(b/a)x. W odróżnieniu od elipsy, ma ekscentryczność e=c/a>1. Hiperbola równoosiowa xy=k to szczególny przypadek z asymptotami na osiach kartezjańskich.</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 18</div>
+    <div class="q">Jak wyznaczysz przecięcia paraboli z prostą?</div>
+    <div class="a">Podstawiam równanie prostej y=mx+q do równania paraboli y=ax²+bx+c: mx+q=ax²+bx+c → ax²+(b−m)x+(c−q)=0. Wyróżnik Δ'=(b−m)²−4a(c−q) mówi czy jest 0, 1 lub 2 przecięcia. Jeśli Δ'>0: 2 punkty (sieczna). Jeśli Δ'=0: 1 punkt (styczna). Jeśli Δ'&lt;0: brak przecięć.</div>
+  </div>
+</div>
+
+<!-- Pytania 19-26: Funkcje -->
+<div class="page">
+  <h1>Pytania 19–26 — Funkcje i Logarytmy</h1>
+  <div class="module-tag">Moduły 5–6</div>
+
+  <div class="qa">
+    <div class="num">Pytanie 19</div>
+    <div class="q">Co to jest dziedzina funkcji i jak ją wyznaczysz dla f(x) = √(x²−4) / (x−1)?</div>
+    <div class="a">Dziedzina to zbiór wartości x dla których f(x) jest określona. Warunki: argument pierwiastka ≥ 0 → x²−4 ≥ 0 → x≤−2 lub x≥2; mianownik ≠ 0 → x≠1. Łącząc: dziedzina to (−∞,−2] ∪ [2,+∞), z automatycznym potwierdzeniem że x=1 jest wykluczone (już wykluczone przez warunek pierwiastka).</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 20</div>
+    <div class="q">Wyjaśnij funkcję logarytmiczną i jej podstawowe własności.</div>
+    <div class="a">log_a(b)=c oznacza a^c=b, przy a>0, a≠1, b>0. Własności: log_a(BC)=log_a(B)+log_a(C); log_a(B/C)=log_a(B)−log_a(C); log_a(Bⁿ)=n·log_a(B); zmiana podstawy: log_a(b)=ln(b)/ln(a). Funkcja log_a(x) jest rosnąca jeśli a>1, malejąca jeśli 0&lt;a&lt;1.</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 21</div>
+    <div class="q">Rozwiąż log₂(x+3) + log₂(x−1) = 3</div>
+    <div class="a">Dziedzina: x+3>0 i x−1>0 → x>1. Następnie: log₂((x+3)(x−1))=3 → (x+3)(x−1)=2³=8 → x²+2x−3=8 → x²+2x−11=0. Wyróżnik: 4+44=48 > 0. x=(−2±√48)/2=−1±2√3. x₁=−1+2√3≈2,46 (przyjęte, >1), x₂=−1−2√3&lt;0 (odrzucone). Rozwiązanie: x=−1+2√3.</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 22</div>
+    <div class="q">Co to jest symetria funkcji? Jak rozpoznajesz funkcje parzyste i nieparzyste?</div>
+    <div class="a">Parzysta: f(−x)=f(x) dla każdego x w dziedzinie → wykres symetryczny względem osi y. Nieparzysta: f(−x)=−f(x) → symetryczny względem początku układu. Np: x², cos(x) są parzyste; x³, sin(x), tan(x) są nieparzyste. Wiele funkcji nie jest ani parzystych ani nieparzystych (np: x²+x).</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 23</div>
+    <div class="q">Jak rozwiążesz 2^(x+1) = 5^(x−1)?</div>
+    <div class="a">Logarytmuję obie strony: (x+1)ln2 = (x−1)ln5. Rozwijam: x·ln2 + ln2 = x·ln5 − ln5. Wyłączam x: x(ln2−ln5) = −ln5−ln2 = −ln10. Zatem x = −ln10/(ln2−ln5) = ln10/(ln5−ln2) = ln10/ln(5/2) = log_(5/2)(10). Numerycznie: ≈ ln10/ln2,5 ≈ 2,302/0,916 ≈ 2,51.</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 24</div>
+    <div class="q">Wyjaśnij funkcję odwrotną i jak ją wyznaczyć.</div>
+    <div class="a">Funkcja odwrotna f⁻¹ jest taka że f(f⁻¹(x))=x. Istnieje tylko gdy f jest bijekcją (różnowartościowa i na). Wyznaczenie: zapisz y=f(x), zamień x i y, rozwiąż dla y. Np: f(x)=2x+3 → y=2x+3 → x=2y+3 → y=(x−3)/2. Więc f⁻¹(x)=(x−3)/2. Graficznie: f⁻¹ to odbicie f względem prostej y=x.</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 25</div>
+    <div class="q">Co to jest funkcja rosnąca i malejąca? Jak je wyznaczamy?</div>
+    <div class="a">f jest rosnąca w przedziale I jeśli dla x₁ &lt; x₂ → f(x₁) &lt; f(x₂). Malejąca: jeśli x₁ &lt; x₂ → f(x₁) > f(x₂). Przez rachunek różniczkowy: f jest rosnąca gdzie f'(x) > 0, malejąca gdzie f'(x) &lt; 0. Punkty gdzie f'(x)=0 mogą być maksimami, minimami lub przegięciami z poziomą styczną.</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 26</div>
+    <div class="q">Co to jest asymptota? Rodzaje i jak je wyznaczamy.</div>
+    <div class="a">Pionowa: x=a jeśli lim(x→a) f(x) = ±∞. Pozioma: y=L jeśli lim(x→±∞) f(x) = L. Skośna: y=mx+q jeśli m=lim(x→∞) f(x)/x ≠ 0,∞ i q=lim(x→∞) [f(x)−mx]. Np: f(x)=(x²+1)/(x−1): asymptota skośna y=x+1 i asymptota pionowa x=1.</div>
+  </div>
+</div>
+
+<!-- Pytania 27-34: Trygonometria -->
+<div class="page">
+  <h1>Pytania 27–34 — Trygonometria</h1>
+  <div class="module-tag">Moduł 7</div>
+
+  <div class="qa">
+    <div class="num">Pytanie 27</div>
+    <div class="q">Wyjaśnij podstawową tożsamość trygonometryczną i wyprowadź ją.</div>
+    <div class="a">sin²α + cos²α = 1 dla każdego α. Wyprowadzenie z okręgu jednostkowego: punkt na x²+y²=1 ma współrzędne (cosα, sinα). Podstawiając: cos²α + sin²α = 1. Konsekwencje: sin²α = 1−cos²α, 1+tan²α = 1/cos²α (dzieląc przez cos²α, gdy cosα≠0).</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 28</div>
+    <div class="q">Zapisz dokładne wartości sin, cos, tan dla 0°, 30°, 45°, 60°, 90°.</div>
+    <div class="a">
+      0°: sin=0, cos=1, tan=0 ·
+      30°: sin=1/2, cos=√3/2, tan=1/√3=√3/3 ·
+      45°: sin=√2/2, cos=√2/2, tan=1 ·
+      60°: sin=√3/2, cos=1/2, tan=√3 ·
+      90°: sin=1, cos=0, tan=nieokreślona.
+      Mnemotechnika sin(0°→90°): 0, 1/2, √2/2, √3/2, 1 (rosnące pierwiastki z 0,1,2,3,4 podzielone przez 2).
+    </div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 29</div>
+    <div class="q">Sformułuj i wyjaśnij Twierdzenie Sinusów.</div>
+    <div class="a">W trójkącie ABC: a/sinA = b/sinB = c/sinC = 2R, gdzie R to promień okręgu opisanego. Służy do wyznaczenia boków lub kątów: jeśli znasz bok i kąt naprzeciwległy, możesz znaleźć każdy inny bok lub kąt. Warunki: znane kąty i co najmniej jeden bok. Nie stosuj Twierdzenia Sinusów gdy trójkąt jest prostokątny (używaj Twierdzenia Pitagorasa).</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 30</div>
+    <div class="q">Sformułuj i wyjaśnij Twierdzenie Cosinusów (Carnota).</div>
+    <div class="a">a² = b² + c² − 2bc·cosA (i analogicznie dla pozostałych boków). Gdy A=90°: 2bc·cosA=0 i redukuje się do Pitagorasa. Stosujemy gdy znamy dwa boki i kąt zawarty (przypadek BKB) lub wszystkie trzy boki (przypadek BBB). Z Twierdzenia Cosinusów można też wyznaczyć cosA = (b²+c²−a²)/(2bc).</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 31</div>
+    <div class="q">Jak rozwiązujesz równania trygonometryczne typu sin(x) = k?</div>
+    <div class="a">Jeśli |k|>1: brak rozwiązań. Jeśli |k|≤1: szukamy rozwiązań na okręgu jednostkowym. Dla sin(x)=1/2: x₁=π/6 i x₂=π−π/6=5π/6 w przedziale [0,2π]. Rozwiązanie ogólne: x = π/6 + 2kπ lub x = 5π/6 + 2kπ, k∈ℤ. Dla cos(x)=k: dwa symetryczne rozwiązania względem osi x na okręgu. Dla tan(x)=k: jedno rozwiązanie na okres π.</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 32</div>
+    <div class="q">Wyjaśnij wzory addycyjne dla sinusa i cosinusa.</div>
+    <div class="a">sin(α±β) = sinα·cosβ ± cosα·sinβ. cos(α±β) = cosα·cosβ ∓ sinα·sinβ. Z nich wynikają wzory na funkcje podwojonego kąta: sin(2α) = 2sinα·cosα; cos(2α) = cos²α − sin²α = 1−2sin²α = 2cos²α−1. Zastosowanie: sin(75°) = sin(45°+30°) = sin45°cos30° + cos45°sin30° = (√2/2)(√3/2)+(√2/2)(1/2) = √6/4+√2/4.</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 33</div>
+    <div class="q">Co to jest miara kąta w radianach?</div>
+    <div class="a">Jeden radian to kąt środkowy odpowiadający łukowi równemu promieniowi. π radianów = 180°. Przeliczenie: stopnie → radiany: mnóż przez π/180. Radiany → stopnie: mnóż przez 180/π. Np: 90° = π/2 rad; 270° = 3π/2 rad; 1 rad ≈ 57,3°. Radiany są obowiązkowe w analizie matematycznej (pochodne sin i cos, długość łuku l=rα).</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 34</div>
+    <div class="q">Jak wyznaczysz pole trójkąta wzorem trygonometrycznym?</div>
+    <div class="a">P = (1/2)·b·c·sinA, gdzie b i c to dwa boki a A to kąt zawarty między nimi. Np: b=5, c=8, A=30°: P=(1/2)·5·8·sin30°=(1/2)·5·8·(1/2)=10. Ten wzór uogólnia P=podstawa·wysokość/2 bo wysokość względem boku b wynosi c·sinA.</div>
+  </div>
+</div>
+
+<!-- Pytania 35-42: Analiza -->
+<div class="page">
+  <h1>Pytania 35–42 — Analiza: Pochodne i Całki</h1>
+  <div class="module-tag">Moduły 8–9</div>
+
+  <div class="qa">
+    <div class="num">Pytanie 35</div>
+    <div class="q">Co to jest pochodna i jaka jest jej interpretacja geometryczna?</div>
+    <div class="a">f'(x₀) = lim[h→0] (f(x₀+h)−f(x₀))/h, jeśli granica istnieje. Geometrycznie: f'(x₀) to współczynnik kierunkowy stycznej do wykresu f w punkcie (x₀, f(x₀)). Fizycznie: reprezentuje prędkość chwilową (pochodna drogi względem czasu) lub przyspieszenie.</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 36</div>
+    <div class="q">Zapisz główne reguły różniczkowania.</div>
+    <div class="a">(f+g)' = f'+g'; (cf)' = cf'; (f·g)' = f'g+fg'; (f/g)' = (f'g−fg')/g² (g≠0). Złożenie: [f(g(x))]' = f'(g(x))·g'(x). Pochodne podstawowe: (xⁿ)' = nxⁿ⁻¹; (eˣ)' = eˣ; (ln x)' = 1/x; (sinx)' = cosx; (cosx)' = −sinx; (aˣ)' = aˣ·ln a.</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 37</div>
+    <div class="q">Co to jest punkt maksimum lub minimum i jak je wyznaczamy?</div>
+    <div class="a">Punkt stacjonarny x₀ spełnia f'(x₀)=0. Klasyfikacja: jeśli f''(x₀)>0 → minimum lokalne; jeśli f''(x₀)&lt;0 → maksimum lokalne; jeśli f''(x₀)=0 → test nierozstrzygający (potrzebna analiza znaku f'). Alternatywnie: obserwuję znak f' wokół x₀ — jeśli przechodzi z + na − to maksimum, z − na + to minimum.</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 38</div>
+    <div class="q">Co to jest punkt przegięcia i jak go wyznaczamy?</div>
+    <div class="a">Punkt przegięcia to punkt w którym krzywa zmienia wklęsłość: z wklęsłej ku górze (f''>0) na wklęsłą ku dołowi (f''&lt;0) lub odwrotnie. Warunek konieczny: f''(x₀)=0. Ale niewystarczający: trzeba sprawdzić że f'' zmienia znak w x₀. Np: f(x)=x³: f''(x)=6x, f''(0)=0 i 6x zmienia znak w 0 → przegięcie w x=0.</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 39</div>
+    <div class="q">Wyjaśnij Twierdzenie Rolle'a.</div>
+    <div class="a">Jeśli f jest ciągła na [a,b], różniczkowalna na (a,b) i f(a)=f(b), to istnieje co najmniej jedno c∈(a,b) takie że f'(c)=0. Interpretacja: jeśli funkcja ma tę samą wartość na obu końcach, to gdzieś pośrodku jej styczna musi być pozioma. Jest podstawą Twierdzenia Lagrange'a (które uogólnia warunek f(a)=f(b)).</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 40</div>
+    <div class="q">Co to jest całka oznaczona i co reprezentuje geometrycznie?</div>
+    <div class="a">∫ₐᵇ f(x)dx = lim[n→∞] Σᵢ f(xᵢ)·Δx, gdzie [a,b] dzielimy na n przedziałów o szerokości Δx=(b−a)/n. Geometrycznie: całka oznaczona f na [a,b] reprezentuje algebraiczne pole między wykresem f, osią x i prostymi x=a, x=b. Dodatnie gdzie f>0, ujemne gdzie f&lt;0.</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 41</div>
+    <div class="q">Sformułuj Podstawowe Twierdzenie Rachunku Całkowego.</div>
+    <div class="a">Jeśli F(x) jest pierwotną f(x) (tzn. F'(x)=f(x)), to ∫ₐᵇ f(x)dx = F(b)−F(a). Łączy to całkowanie (obliczanie pól) z różniczkowaniem (wyznaczanie pierwotnej). Np: ∫₀² (2x+1)dx = [x²+x]₀² = (4+2)−(0+0) = 6.</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 42</div>
+    <div class="q">Jak obliczasz pole między dwiema krzywymi f(x) i g(x) na [a,b]?</div>
+    <div class="a">P = ∫ₐᵇ |f(x)−g(x)| dx. Jeśli f(x)≥g(x) na całym [a,b]: P = ∫ₐᵇ (f(x)−g(x)) dx. Jeśli krzywe przecinają się, wyznaczam punkty przecięcia (zera f−g=0), dzielę przedział i całkuję osobno na każdym fragmencie, biorąc zawsze wartość bezwzględną różnicy.</div>
+  </div>
+</div>
+
+<!-- Pytania 43-50: Prawdopodobieństwo -->
+<div class="page">
+  <h1>Pytania 43–50 — Prawdopodobieństwo i Statystyka</h1>
+  <div class="module-tag">Moduły 10–11</div>
+
+  <div class="qa">
+    <div class="num">Pytanie 43</div>
+    <div class="q">Co to jest prawdopodobieństwo klasyczne i jakie są jego aksjomaty?</div>
+    <div class="a">P(A) = przypadki sprzyjające / przypadki ogółem (równoprawdopodobne). Aksjomaty Kołmogorowa: 1) P(A)≥0; 2) P(Ω)=1 (przestrzeń zdarzeń elementarnych ma prawdopodobieństwo 1); 3) jeśli A i B są rozłączne (A∩B=∅), to P(A∪B)=P(A)+P(B). Konsekwencje: P(∅)=0; P(Aᶜ)=1−P(A); P(A∪B)=P(A)+P(B)−P(A∩B).</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 44</div>
+    <div class="q">Co to jest prawdopodobieństwo warunkowe i jak je obliczamy?</div>
+    <div class="a">P(A|B) = P(A∩B)/P(B), przy P(B)>0. Reprezentuje prawdopodobieństwo A wiedząc że B już zaszło. Np: w talii 40 kart, jeśli wiesz że karta jest czerwona (10 kart), prawdopodobieństwo że to as wynosi P(as|czerwona) = P(as czerwony)/P(czerwona) = (1/40)/(10/40) = 1/10. A i B są niezależne jeśli P(A|B)=P(A), tzn. P(A∩B)=P(A)·P(B).</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 45</div>
+    <div class="q">Wyjaśnij Twierdzenie Bayesa prostymi słowami.</div>
+    <div class="a">P(B|A) = P(A|B)·P(B) / P(A). Pozwala nam „odwrócić" prawdopodobieństwa warunkowe: jeśli wiem jak prawdopodobne jest A pod warunkiem B, mogę obliczyć jak prawdopodobne jest B pod warunkiem A. P(A) obliczamy wzorem na prawdopodobieństwo całkowite: P(A)=P(A|B)·P(B)+P(A|Bᶜ)·P(Bᶜ). Np: test medyczny — oblicza prawdopodobieństwo choroby przy pozytywnym wyniku testu.</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 46</div>
+    <div class="q">Co to jest symbol Newtona i kiedy się go używa?</div>
+    <div class="a">C(n,k) = n! / (k!(n−k)!), czytane „n nad k". Liczy sposoby wyboru k elementów z n bez kolejności i bez powtórzeń. Np: C(5,2) = 5!/(2!·3!) = 10. Stosuje się w rachunku prawdopodobieństwa: ile rąk 2-kartowych można uzyskać z 5 kart? 10. We wzorze Newtona: (a+b)ⁿ = Σₖ C(n,k)·aⁿ⁻ᵏ·bᵏ.</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 47</div>
+    <div class="q">Co to jest średnia arytmetyczna, dominanta i mediana?</div>
+    <div class="a">Średnia: suma wszystkich wartości / liczba wartości. Mediana: wartość środkowa (przy nieparzystym n) lub średnia dwóch środkowych (parzystym n) po posortowaniu danych. Dominanta: wartość pojawiająca się najczęściej. Np: dane {2, 3, 3, 5, 7}: średnia=(2+3+3+5+7)/5=4, mediana=3, dominanta=3. Mediana jest bardziej odporna niż średnia na wartości odstające.</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 48</div>
+    <div class="q">Co to jest wariancja i odchylenie standardowe?</div>
+    <div class="a">Wariancja σ² = Σᵢ(xᵢ−x̄)²/n: mierzy jak daleko dane odstają od średniej. Odchylenie standardowe σ = √(wariancja): ma tę samą jednostkę co dane. Jeśli σ=0: wszystkie wartości równe średniej. Duże σ: dane bardzo rozproszone. Np: {1,1,1,1}: σ=0. {1,3,5,7}: x̄=4, σ²=[(9+1+1+9)/4]=5, σ=√5≈2,24.</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 49</div>
+    <div class="q">Co to jest rozkład normalny i dlaczego jest ważny?</div>
+    <div class="a">Rozkład normalny (krzywa dzwonowa) jest symetryczny względem średniej μ, z rozproszeniem kontrolowanym przez σ. Zasada 68-95-99,7: około 68% danych leży w odległości 1σ od średniej, 95% w 2σ, 99,7% w 3σ. Jest ważny bo wiele zjawisk naturalnych go naśladuje (wzrosty, błędy pomiarów) i ze względu na Centralne Twierdzenie Graniczne: średnia wielu próbek ma rozkład normalny niezależnie od rozkładu oryginalnego.</div>
+  </div>
+
+  <div class="qa">
+    <div class="num">Pytanie 50</div>
+    <div class="q">Jak obliczasz prawdopodobieństwo z rozkładem dwumianowym?</div>
+    <div class="a">P(X=k) = C(n,k)·pᵏ·(1−p)ⁿ⁻ᵏ, gdzie n = liczba prób, k = pożądane sukcesy, p = prawdopodobieństwo sukcesu w jednej próbie. Np: rzucam kostką 5 razy; prawdopodobieństwo uzyskania dokładnie 2 szóstek: p=1/6, n=5, k=2. P(X=2) = C(5,2)·(1/6)²·(5/6)³ = 10·(1/36)·(125/216) ≈ 0,161 (16,1%).</div>
+  </div>
+
+  <div class="tip-box" style="margin-top:14px"><strong>Następny krok:</strong> wróć do 130 Map do Matematyki żeby powtórzyć moduły powiązane z pytaniami które sprawiły ci trudność. Powodzenia na maturze ustnej!</div>
+</div>
+
+</body>
+</html>
